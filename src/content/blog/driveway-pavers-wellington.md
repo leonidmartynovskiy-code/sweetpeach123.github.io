@@ -1,90 +1,87 @@
 ---
-title: "Wellington Driveway Pavers for Acreage and Horse Trailers"
-seoTitle: "Driveway Pavers in Wellington | Pavers of Palm Beach"
-description: "Plan driveway pavers in Wellington for an acreage property, with guidance on engineering permits, trailer loads, base depth, edge support, and drainage."
+title: "Driveway Pavers in Wellington: Standard Lots and Acreage"
+seoTitle: "Driveway Pavers in Wellington: Replacement and Acreage"
+description: "Plan a Wellington driveway replacement on a standard or acreage lot, with permit questions and real concrete and porcelain paver projects."
 slug: "driveway-pavers-wellington"
 pubDate: 2026-09-18
 heroImage: "/images/driveway-pavers-wellington.jpg"
 draft: false
 ---
 
-Driveway pavers in Wellington need a different plan when the property is an acre or larger and the drive carries loaded horse trailers. The Village requires an engineering permit instead of a building permit at that lot size. Long approaches, circular drives, and service aprons also need room for trailer turns, drainage that keeps working, and a base and edge system suited to repeated truck loads. Choosing the paver color comes after identifying the permit route and how vehicles actually use the property.
+For driveway pavers in Wellington, start with your lot size and confirm the Village permit route. Ask what is beneath the current surface and how the replacement will meet the garage and street elevations. Describe how you use the driveway, including any loaded horse trailers, so the proposed construction addresses your vehicles.
 
-Our [paver driveway installation in Wellington](/services/driveways/wellington/) starts with those site and vehicle requirements.
+Request [driveway pavers installation in Wellington](/services/driveways/wellington/) with those questions in hand. The completed projects below show two approaches: replacing old concrete pavers over an existing sub base, and installing porcelain with partial removal of an existing concrete slab.
 
-## An acre changes the permit route
+## Which permit route applies below and above one acre?
 
-The [Village of Wellington Driveway Package](https://www.wellingtonfl.gov/DocumentCenter/View/5753/Driveway-Packet_FINAL-es) states that properties equal to or greater than 1 acre need an engineering permit in place of a building permit. The threshold concerns the parcel, not the area being resurfaced. A small extension on an acreage property still starts with that distinction.
+The [Village of Wellington Driveway Package](https://www.wellingtonfl.gov/DocumentCenter/View/5753/Driveway-Packet_FINAL-es#page=2) lists a completed Building Permit Application among its required documents. It then says properties equal to or greater than 1 acre need an engineering permit in place of a building permit. The same parcel-size question appears in the packet's Driveway Affidavit.
 
-For an owner in Palm Beach Point or Southfields, the useful first document is the property survey. It lets the contractor identify the lot, the proposed work, and where the driveway meets public land or crosses an easement. Describing the job as a replacement does not answer those questions.
+For a lot below 1 acre, ask: does this proposed replacement follow the packet's building-permit application route, and does any street connection or swale work need separate engineering approval? Have the Village confirm the route for your scope.
 
-Association approval is a separate check. Some equestrian neighborhoods have no HOA; others have their own requirements. Establish what applies to the property before ordering materials. A Village permit and an association's approval serve different purposes, and neither should be assumed from what a nearby owner was allowed to build.
+For a parcel of 1 acre or more, begin with the stated engineering-permit requirement. Check the parcel area on the survey, then identify the actual driveway work. Keep those measurements separate when discussing the application.
 
-## Put the apron, swale, and survey on the same plan
+The packet requires a survey completed within the past 2 years, with the work marked clearly and its dimensions and square footage shown. It calls for Section 300 Engineering Standards details when the work abuts public right of way. Ask whether the marked survey covers every area being replaced or extended before the application is submitted.
 
-Separate the entrance apron at the street from the service or turning apron inside the property. The street connection involves the public right of way and drainage. The interior apron must accommodate the truck and trailer without sending wheels across unsupported edges. Drawing both makes the full scope visible.
+## Replacing old concrete pavers: our Wellington example
 
-Use the Village checklist to compare the proposed work with the paperwork:
+One of our jobs in Wellington in November 2025 involved a front driveway of about 8,000 square feet. We removed the existing concrete pavers, then graded and compacted. The replacement used owner-supplied concrete pavers, sand set over the existing sub base in an interlocking pattern.
 
-| Property or work condition | Requirement to check |
-| --- | --- |
-| Survey for the application | Completed within the past 2 years; highlight all work, dimensions, and area. |
-| Work abutting public right of way | Include the applicable Section 300 Engineering Standards details. |
-| Brick pavers in the right of way | Include the Hold Harmless Form. |
-| Work in a private easement | Send the Utility Easement Consent Form and survey to each listed utility. |
-| Street apron | Flare the entrance while maintaining a 2-foot setback from the property line. |
-| Final inspection | Provide Certification of Driveway and Swale Grading. |
+We installed a single soldier course border with a hand-troweled concrete edge restraint and filled the joints with mason sand.
 
-The packet prohibits altering, painting, or staining sidewalks and public rights of way. Swale alterations require specific engineering approval, and driveway improvements must preserve existing drainage. Confirm the approved street connection detail before extending a paver pattern toward the road.
+For your replacement, ask the contractor what support can remain after the old units are removed. How will its condition and elevations be checked? What would trigger additional excavation or base work, and how would you approve that change? Ask for the distinction between retaining support and rebuilding it to appear in the proposal.
 
-An expansion must match the existing driveway's material and color. A decorative border is allowed when the pattern remains continuous rather than separating old and new sections. The checklist also calls for a Notice of Commencement if applicable.
+If you are keeping part of an existing driveway, use our [guide to matching new pavers with an existing driveway](/blog/matching-new-pavers-existing-driveway/) to prepare the material discussion. Ask what samples can be compared beside the retained area and what variation you would be accepting before ordering.
 
-For the layout, trace water from the driveway toward its existing outlet. Raising a low area without checking the adjoining grades can move the problem elsewhere. The final grading certification belongs in the plan from the start.
+The November proposal included a permit as an estimated fee plus a runner fee. It stated a tentative start within 5 days of permit approval, weather permitting. Ask for your own start conditions in writing, including what happens if approval or weather changes the planned date.
 
-## Design the structure for the loaded trailer
+## Porcelain over existing concrete: our June project
 
-A pickup arriving alone and that pickup towing a loaded horse trailer are different design inputs. Record the vehicles, loaded weights, frequency of visits, and routes through the property. Feed deliveries belong on that list too. Follow the inside trailer wheels through the circular drive and the backing movement into the service area.
+A project we completed in Wellington in June 2026 was a porcelain driveway remodel of about 4,050 square feet. The work combined retained concrete with removal in defined areas.
 
-### Paver thickness follows the duty
+We removed 705 square feet of concrete slab near the garage entrance and street to achieve the proper street and garage slab elevations. Those areas received 6 inches of lime rock base, mechanically compacted. We also removed 115 square feet of slab at the entrance to keep the existing elevation.
 
-[CMHA's construction guidance for interlocking concrete pavers](https://www.cmha.org/resource/pav-tec-002/) describes 60 mm units for driveways and limited vehicle use, and at least 80 mm units for streets and industrial applications. Those categories explain why a surface suitable for passenger cars may need a different specification where heavy vehicles travel repeatedly.
+On the remaining concrete driveway, we scored the slab every 2 feet in both directions for mechanical bond. We installed Pietra di Vals porcelain pavers measuring 16 x 32 x 1 1/8 inches in a breaking-line pattern with infinity-edge borders. The setting bed was 0.5 to 1.0 inches of Type M mortar, and each paver was back-buttered with full-coverage thinset.
 
-They do not establish a universal thickness for every horse trailer. The designer must match the pavers and supporting structure to the actual loads. An 80 mm unit cannot compensate for an inadequately prepared base, and the presence of a trailer alone does not establish the complete design.
+We trued the work to plane and the required slopes, then grouted the joints after cure. The scope included acid washing and pressure cleaning to remove grout haze. Permit runner services covered coordination and submission of applications, with follow-ups to the building department.
 
-### Base depth and compaction work together
+If you want porcelain, start with the questions in our [porcelain driveway product check](/blog/porcelain-driveway-pavers-product-check/). Does the exact product have documentation for your intended vehicle use and proposed setting method? Ask the installer which portions of your slab could remain, where removal would be needed to meet elevations, and what detail would connect the different areas. Ask for the cleaning procedure approved for the chosen materials.
 
-The same CMHA note gives a minimum compacted aggregate base of 6 inches for residential driveways on well-drained soils. Treat that as a reference condition, not a blanket specification for an equestrian property. Vehicle loading, soil strength, and moisture determine whether a deeper or stabilized base is needed. CMHA recommends asphalt- or cement-stabilized aggregate under very heavy loads and over weak or saturated subgrades.
+Request a site assessment through our [driveway pavers installation service](/services/driveways/) before committing to a surface-only replacement. Ask us to review the existing driveway and discuss which removal and support details need to be included in your proposal.
 
-Depth in the proposal should mean depth after compaction. Material is placed in successive lifts matched to the compaction equipment. For vehicular areas, CMHA specifies at least 98% of modified Proctor density under ASTM D1557 or AASHTO T180. The construction plan should identify the applicable target and how it will be verified.
+## Keep the apron and swale on the approved plan
 
-During the site visit, point out ruts, recurring settlement, and places that stay wet. These observations help identify where the existing support needs investigation. Simply resetting the visible pavers can leave the cause below them untouched.
+The Village packet requires a Hold Harmless Form for brick pavers in public right of way. For work in a private easement, it calls for the Utility Easement Consent Form and a survey showing the proposed work to be sent to each listed company. Ask the contractor which of these conditions applies at your entrance.
 
-## Give turning areas an edge that holds
+The packet calls for a flared driveway apron while maintaining a 2-foot setback from the property line. It prohibits altering a swale without engineering approval and says driveway improvements shall not impede existing drainage. Certification of Driveway and Swale Grading is listed for final inspection.
 
-At a bend or turnaround, tires push sideways as well as downward. If the perimeter moves, the outside pavers can separate and joint material can escape. A border row makes the edge look finished, but the restraint behind it must provide the lateral support.
+Show the street apron separately from any interior turning or service area when discussing the plan. Which approved detail applies at the road? How will the proposed grades meet the swale? If you are expanding the driveway, the packet requires matching material and color; a decorative border or design must maintain a continuous pattern across the sections.
 
-[CMHA's guide to edge restraints](https://www.cmha.org/resource/pav-tec-003/) requires restraints around the perimeter and at changes in surface material. It specifically cautions that troweled reinforced concrete restraints intended for light residential use can be overloaded by accelerating, braking, and turning vehicles. The detail must suit the traffic, not simply carry the label "concrete edge."
+## Acreage and horse trailers: choose the structure for the traffic
 
-Follow the restraint around the outside of the circular drive, along the service apron, and beside gate openings. Its support needs attention wherever a trailer wheel tracks close to the boundary. Steel is not an automatic upgrade: CMHA limits steel restraints to rigid bases and excludes them from flexible bases.
+For an acreage property, describe the loaded vehicles and their frequency of use. Ask the designer to review the turning path into the property and any backing movement toward a stable or service area. Where will trailer wheels run close to the driveway edge? Which areas need to carry deliveries as well as household vehicles?
 
-For an existing driveway, widening joints along a curve are a reason to inspect the perimeter and its foundation before replacing individual units. Repairs need to address the movement as well as the appearance.
+[CMHA's Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/) describes 60 mm concrete units for driveways and limited vehicle use, and at least 80 mm for streets and industrial applications. Ask which duty applies to the intended traffic and what supports the selected thickness. These concrete-unit categories do not establish a specification for the porcelain project described above.
 
-## What belongs in the estimate and schedule
+The same note gives a minimum compacted aggregate base of 6 inches for residential driveways on well-drained soils. Ask whether that reference condition fits your property. CMHA recommends asphalt- or cement-stabilized aggregate under very heavy loads and over weak or saturated subgrades.
 
-Compare proposals by the work they include. Surface area and paver selection describe only part of an acreage driveway. Excavation, removal, base preparation, restraint construction, drainage details, and the street connection all affect the scope. A wide service apron may also need a different structural detail from a lightly used branch to the house.
+The note also specifies at least 98% of modified Proctor density under ASTM D1557 or AASHTO T180 for vehicular areas. Ask which compaction target applies to each layer in your proposed design and how it will be verified. Have the proposal state the base depth after compaction.
 
-Ask the estimate to identify the proposed paver thickness, compacted base section, treatment of unsuitable ground, and responsibility for survey and engineering documents. If ground conditions remain unverified, the proposal should explain how that uncertainty will be resolved before the affected work proceeds.
+Point out any ruts or areas that remain wet and ask what investigation is needed before the support is accepted. If the contractor proposes retaining an existing sub base, what evidence supports its use under the vehicles you have described? Request the answer before approving the surface material.
 
-The schedule needs room for the survey, any association review, the permit package, required utility responses, and Village review. Construction access matters too. Plan how feed deliveries and trailers will reach the property while the drive is open, and agree on the conditions for returning heavy vehicles to the completed surface. A completion date has little value if it leaves those dependencies unexplained.
+## Edge restraint at turns and service aprons
 
-## How we plan a Wellington acreage driveway
+[CMHA's Edge Restraints for Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-003/) explains that restraints hold units together against horizontal forces from traffic. It requires restraints around the perimeter and where the surface material changes. Ask the contractor to identify the actual restraint along each boundary, including the support beneath it.
 
-At Pavers of Palm Beach, the starting point is the driveway's use. Our approach to [how we build paver driveways](/services/driveways/) connects layout, preparation, installation, and finishing details. On an acreage property, we also walk the delivery route and turning area with the owner so the scope reflects working access to the stable.
+The note limits its troweled reinforced concrete restraint detail to pedestrian and light residential driveway loading, warning that accelerating, braking and turning vehicles may exceed its capacity. For a loaded trailer route, ask the designer whether the selected restraint detail suits those movements. A proposal that specifies a hand-troweled concrete edge should explain the construction intended for your traffic.
 
-The [site assessment and permit coordination in our process](/about/our-process/) begin with measurements and a review of the available survey. We identify the required design input, assemble the applicable Village package, and coordinate the work around the approved scope and inspections. Owners considering related improvements can find the wider service scope in [our work across Wellington](/service-areas/wellington/).
+Ask to review the boundary beside the gate and around the turnaround. Does the drawing account for where wheels will track? If steel edging is proposed, ask how the base meets CMHA's restriction: steel restraints are for rigid bases, with use on flexible bases excluded. Have the specified restraint checked against the supporting construction before approving a substitution.
 
-Arrange a site visit for [paver driveway planning and installation in Wellington](/services/driveways/wellington/). We will measure the approach and aprons, review truck and trailer movements, and establish what survey and engineering information is needed to prepare the permit package. That gives the estimate a defined layout and construction scope.
+## Define responsibilities before setting a start date
 
-## Start with the route your vehicles use
+Ask the proposal to separate removal from the work on the retained support. Where will new base be supplied? What setting method is included for the selected product? Request the drainage detail and the perimeter construction, with responsibility for the survey and permit submissions assigned.
 
-Send Pavers of Palm Beach your property address, the survey if available, and a description of the trucks and horse trailers using the driveway. Include any drainage or settlement concerns. [Contact our team to arrange a driveway assessment](/contact/), and we will organize a site visit, measure the proposed work, and map out the documents needed for submission to the Village of Wellington.
+When reviewing [our project process](/about/our-process/), ask who will handle review comments and arrange the required inspections. If you supply the pavers, who checks the delivered quantity and condition? What happens if additional material is needed or the selected product changes during review?
+
+Discuss access while the driveway is open. Where can household vehicles park, and how would necessary deliveries reach the property? For equestrian use, ask how trailer access will be handled during the work and what conditions govern its return. Request a schedule tied to the approvals and material availability confirmed for your project.
+
+To plan [driveway pavers installation in Wellington](/services/driveways/wellington/), bring your survey if available and describe the existing surface. [Contact our team for a driveway assessment](/contact/) and request a site visit to discuss the replacement area and its vehicle use. Ask for the permit route and any remaining design questions to be resolved in the written scope before you authorize construction.
