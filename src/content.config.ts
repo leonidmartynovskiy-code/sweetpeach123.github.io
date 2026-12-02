@@ -11,7 +11,13 @@ const blog = defineCollection({
     seoTitle: z.string().optional(),  // shorter <title> tag when the H1 headline is long
     description: z.string(),
     slug: z.string(),
-    pubDate: z.coerce.date(),
+    // A date-only value (2026-07-13) is a calendar day, not UTC midnight: read it as noon UTC
+    // so the visible America/New_York label shows the same day as the frontmatter and JSON-LD.
+    pubDate: z.preprocess(
+      (v) => (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) ? `${v}T12:00:00Z`
+        : v instanceof Date && v.getUTCHours() === 0 && v.getUTCMinutes() === 0 ? new Date(v.getTime() + 12 * 3600e3) : v),
+      z.coerce.date()
+    ),
     heroImage: z.string(),       // path under /images/, e.g. /images/pool-deck-pavers-south-florida.jpg
     draft: z.boolean().default(false),
   }),
