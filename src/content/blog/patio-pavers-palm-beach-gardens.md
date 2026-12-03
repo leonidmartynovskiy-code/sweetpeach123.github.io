@@ -1,87 +1,96 @@
 ---
 title: "Patio Pavers in Palm Beach Gardens: Plan Before You Build"
 seoTitle: "Patio Pavers Palm Beach Gardens | Pavers of Palm Beach"
-description: "Plan patio pavers in Palm Beach Gardens with guidance on HOA approval, city permits, proper base preparation and material choices for a lasting patio."
+description: "Plan patio pavers in Palm Beach Gardens with permit guidance and two county projects covering base preparation, downspouts and step heights."
 slug: "patio-pavers-palm-beach-gardens"
 pubDate: 2026-09-17
 heroImage: "/images/patio-pavers-palm-beach-gardens.jpg"
 draft: false
 ---
 
-Patio pavers in Palm Beach Gardens start with community approval of the color and laying pattern, followed by city permit requirements and a base designed for the site's sandy soil. The committee's decision affects what you can install; the permit process affects what must be documented. Below the surface, proper excavation and compacted stone determine whether the patio stays even. Set the drainage direction before choosing the final footprint, especially where a larger patio will meet an existing pool deck.
+Plan patio pavers in Palm Beach Gardens around community approval requirements and the city's permit checklist, with drainage and finished elevations resolved before installation. For interlocking concrete pavers, CMHA recommends a compacted base suited to the soil and intended use. Establish where water will go and how the patio will meet existing steps before choosing the final footprint.
 
-Our [paver patio installation in Palm Beach Gardens](/services/patios/palm-beach-gardens/) includes preparing the community committee package and obtaining the city permit. Those steps belong in the project scope from the beginning.
+Our [paver patio installation in Palm Beach Gardens](/services/patios/palm-beach-gardens/) includes preparing the community committee package and obtaining the city permit. Put those responsibilities in the written scope alongside the construction work.
 
 ## Start with the community design committee
 
-In golf communities such as PGA National, BallenIsles, Frenchman's Creek and Mirasol, design committees often guide the color family and laying pattern. That helps keep views from the street and golf course consistent. Requirements vary by association, so a neighbor's finished patio is a useful reference, not approval for yours.
+Get your association's current submission instructions before ordering materials. Does the committee require a particular color family or laying pattern? What must the drawing show, and does a later product substitution need another review? Use the written requirements for your property when preparing the selection package.
 
-For a house built in the 1990s or 2000s, put samples beside the existing pool coping and exterior walls. A replacement patio can look disconnected if its undertone fights the finishes you intend to keep. Show the proposed border with the field pavers so the committee can judge the whole surface.
+Put samples beside the existing pool coping and exterior walls. Show the proposed border with the field pavers, and include the patio limits on the drawing. Keep the written decision with that drawing so the contractor has a record of the selection you intend to build.
 
-Ask for the current submission instructions before ordering materials. Prepare a layout showing the proposed limits, accompanied by the selected product and pattern. Keep the written decision with the approved drawing. A later substitution should go back through the association's process when required.
-
-The patio may also need to relate to a walkway or driveway already on the property. Our [pavers services throughout Palm Beach Gardens](/service-areas/palm-beach-gardens/) provide context for coordinating that work without treating each surface as an unrelated design.
+If the patio will meet a walkway or pool deck, show the connection in the same plan. Our [pavers services throughout Palm Beach Gardens](/service-areas/palm-beach-gardens/) provide context for discussing related work during the site visit. Ask which surfaces are included and which will remain in place, including any edge that the new patio must meet.
 
 ## Build the city permit package around the same plan
 
-The city's [Permit Documentation Requirements: Residential - Flatwork, Slab](https://www.pbgfl.gov/DocumentCenter/View/23377/Flatwork-Slab) lists a Universal Municipal Permit Application, Structural/Engineer Plans and a Property Survey. Its review process includes Building Structural and Development Compliance, with Engineering review if applicable. Confirm the requirements for the proposed scope before submission; the checklist allows for additional requirements during review.
+The city's [Permit Documentation Requirements: Residential - Flatwork, Slab](https://www.pbgfl.gov/DocumentCenter/View/24283/Flatwork-Slab) lists a Universal Municipal Permit Application, Structural/Engineer Plans and a Property Survey. Review includes Building Structural and Development Compliance, with Engineering involved if applicable. It lists Footer/Slab and Final Building inspections, with the city identifying those that do not apply. The document is a general checklist and allows additional requirements during review. Confirm its applicability to the proposed patio scope with the city.
 
-An HOA approval letter is required when the plan reviewer specifies it. Community approval can therefore become part of the city's permit requirements, rather than remaining an internal association matter. The checklist also requires a Notice of Commencement for projects with a valuation exceeding $5,000.
+The checklist calls for an HOA approval letter when specified by the plan reviewer. It also lists a Notice of Commencement for projects valued above $5,000. For timing, [Florida Statutes 713.135](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0713/Sections/0713.135.html) requires the applicant to file a copy with the issuing authority before the first inspection when the direct contract exceeds $5,000. The statute prohibits requiring recording as a condition of applying for, processing or issuing the building permit.
 
-Use a consistent footprint in both submissions. If the committee changes the patio boundary, carry that change into the permit drawings. Conflicting versions create avoidable questions. A survey also gives the design team a reference for locating the proposed work on the property.
+Use a consistent footprint in the community and city submissions. If a boundary changes, update the drawings used for both processes. Settle who will answer review comments and which approvals must be in place before site work begins.
 
-### The project sequence
+### Put the sequence in writing
 
-| Step | Who participates | What gets prepared | What can delay it |
-| --- | --- | --- | --- |
-| Establish the layout | Homeowner and contractor | Measured footprint and drainage concept | Unresolved pool or kitchen plans |
-| Obtain community approval | Homeowner, contractor and design committee | Material selection and layout package | Color changes or missing submission items |
-| Complete permit review | Contractor, design professionals as needed and city reviewers | Application, plans and survey; additional documents as required | Review comments or inconsistent drawings |
-| Prepare the site | Installation crew | Excavation and compacted base at planned elevations | Wet ground or unsuitable material uncovered |
-| Install and finish | Installation crew and homeowner | Pavers with edge restraints and completed joints | Material availability or changes to the approved scope |
+1. Agree on a measured footprint and the intended relationship to doors and steps. Include a drainage concept for the proposed area.
+2. Prepare the association submission where required and confirm the city documents for the scope. Keep revisions together with their written decisions.
+3. Before excavation, confirm the selected product and the installation detail, including the planned base and edge support.
+4. Have the contractor identify required inspections and the stages at which work must remain available for inspection. Agree on how changes discovered during excavation will be documented.
+
+## Two Palm Beach County patios we built
+
+These projects we completed in Wellington and Lake Worth Beach give a Palm Beach Gardens owner concrete scope details to discuss. Each began with a different existing surface; use the details to frame questions about your own site.
+
+### Wellington: a back patio with a gutter route underneath
+
+In July 2026, one of our jobs in Wellington created a new back patio of about 390 square feet. We hand-removed existing dirt and sod from the patio area, graded and compacted it, and hauled away the debris. We installed Belgard Dimensions 18 pavers in the Scandina color, sand set over a compacted base in an interlocking pattern.
+
+The patio received a hand-troweled concrete edge restraint, with standard mason sand in the joints. We removed the existing gutter downspout elbow and installed a downspout adaptor, corrugated pipe and a 4-inch pop-up emitter. The gutter outlet ran under the new patio to the emitter outside the patio area.
+
+For your estimate, ask for the downspout route and discharge location to be drawn and priced with the patio. Our guide to [patio pavers around existing downspouts](/blog/patio-pavers-existing-downspouts/) helps prepare that discussion; ask whether the proposed outlet suits your property's drainage plan.
+
+### Lake Worth Beach: replacing a slab beside existing steps
+
+In June 2026, a project we completed in Lake Worth Beach replaced an existing concrete slab with about 230 square feet of pavers. The work included full excavation and demolition of the slab up to the steps. We installed 4 inches of compacted road rock base and 1 inch of screeded bedding sand, then laid 1-inch pavers to the existing design layout.
+
+At the open edges, a hidden border system used pavers mortar-set directly to the compacted road rock. Matching pavers finished the vertical faces of the steps and upper patio, mortar-set to the existing slab. The final landing elevation was about 1-2 inches higher than before.
+
+For your plan, get a drawing of the finished landing elevation beside each existing step and a list of the vertical faces that need cladding. Request the proposed product and support detail in writing; this job's assembly does not establish a standard detail for every patio.
 
 ## What belongs under the finished patio
 
-Sandy ground does not make base preparation optional. Our approach starts with proper excavation, followed by a compacted stone base suited to the site. Digging depth must accommodate the full assembly while preserving the planned relationship to doors and adjacent surfaces.
+CMHA's [Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/) recommends at least 4 inches of compacted base for patios and pedestrian areas over well-drained soils. It specifies a nominal 1-inch bedding sand layer before compaction and a minimum slope of 1.5%. Actual base thickness depends on soil conditions and drainage as well as the expected loading.
 
-For interlocking concrete pavers, CMHA's [Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/) recommends a minimum compacted base thickness of 4 inches for patios and pedestrian areas over well-drained soils. It specifies a nominal 1-inch bedding sand layer before compaction and a minimum slope of 1.5%. These are construction benchmarks, not a substitute for evaluating the actual ground.
+The Lake Worth Beach job above had a documented 4-inch compacted road rock base. That dimension matches the general patio benchmark; it does not verify the suitability of its full assembly for a different property or product. The Wellington record specifies a compacted base without giving its thickness. Your own estimate should state the thickness after compaction.
 
 ### Compact the base before setting the surface
 
-The base needs consistent support. Loose areas under an extension can settle differently from the ground beneath the original patio. Compaction must address the excavated ground and the stone above it, with the finished base following the intended grade.
+CMHA directs installers to correct uneven base areas before placing bedding sand. Extra sand should not be used to fill those dips. Its guidance also calls for compaction of the soil and base to limit settlement.
 
-Bedding sand provides an even setting layer. It should not fill dips left in an uneven base. Correct those dips first. Adding extra sand hides the problem until the finished surface begins to move.
+Excavation depth has to fit the selected paver and its supporting layers at the planned finished elevation, so ask how the contractor will set it. Where the patio meets existing steps, request a drawing that shows the before-and-after relationship. Include any proposed change to the landing in the review of the installation detail.
 
 ### Give water a destination
 
-We plan the slope to carry water away from the house. The design also needs a receiving area or drainage connection suited to the property. Simply pointing runoff toward the nearest edge leaves the job unfinished on paper.
+Show the intended flow direction on the patio plan. Mark where water leaving the surface will go and how that receiving area or connection will be assessed. Include each gutter outlet that crosses the proposed footprint in the site discussion.
 
-A typical project here expands a small builder patio into usable space connected to a pool and outdoor kitchen. Plan drainage across that whole area. The [outdoor living work we do in Palm Beach Gardens](/services/outdoor-living/palm-beach-gardens/) connects those uses, so kitchen locations and walking routes should be settled before the patio is installed. Leave room to pass behind occupied chairs without stepping into planting beds.
+The Wellington project included a pipe beneath the patio and an emitter beyond its edge. For your project, ask who will specify the outlet and confirm its location before the base is covered. If an outdoor kitchen is planned, include its footprint while agreeing on the patio and drainage layout.
 
 ### Restrain the edges
 
-CMHA's [Edge Restraints for Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-003/) calls for restraints around the perimeter and wherever the surface material changes. Their job is to keep the pavers from spreading sideways. A contrasting border creates a visual frame, but that border still needs a suitable restraint detail. Lawn soil pushed against the outside is not enough.
+CMHA's [Edge Restraints for Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-003/) requires restraints around the perimeter and where the surface material changes. Restraints provide lateral support to keep the pavers in position. A border pattern should therefore be accompanied by a construction detail for its support.
+
+Our Wellington patio used a hand-troweled concrete restraint; the Lake Worth Beach job used the hidden mortar-set border described above. Your proposal should name the edge detail for your patio and how it suits the selected product. The records do not establish that either job used every detail illustrated in the CMHA publication.
 
 ## Choose materials within the approved palette
 
-Start with the approved color range, then compare the actual finish. Concrete pavers offer choices in shape and color. Natural stone pavers introduce variation that deserves a sample review, especially beside existing coping. Outdoor porcelain pavers are another option to evaluate with an installation system appropriate to the product and site.
+Specify the product by name and color. The Wellington record identifies Dimensions 18 in Scandina; the Lake Worth Beach record identifies 1-inch pavers without naming a brand. Ask your contractor for the exact product specification and its approved installation method before comparing alternatives.
 
-Do not assume that every light surface feels the same underfoot or that every textured finish behaves the same when wet. Review the selected product's suitability for poolside use. Compare samples in the backyard light, including beside the shaded part of the house. Our [guide to choosing a paver material](/blog/best-paver-material-south-florida/) explains the material decision in more detail.
+Compare physical samples beside the finishes you will retain. If you are considering natural stone or outdoor porcelain, ask what changes in the supporting assembly and edge detail. For a patio beside a pool, request information on wet-area suitability and care. Our [guide to choosing a paver material](/blog/best-paver-material-south-florida/) provides questions for comparing those options.
 
-Pattern affects the appearance of the entire area. A herringbone layout gives rectangular pavers a distinct direction; a running bond creates a quieter field. Let the house and approved community palette guide that choice. On an irregular footprint, draw the border and cuts before installation so awkward slivers do not become the most noticeable detail.
+Show the proposed border and cuts on the layout. Ask how the pattern will meet the steps and whether matching material is included for any vertical faces. For help turning those selections into a scope, [request a patio consultation](/services/patios/). We will measure the proposed area and provide a written, itemized estimate.
 
-To put these decisions into a buildable scope, [request a consultation for your patio project](/services/patios/). We will arrange a site visit, measure the proposed area and prepare a written, itemized estimate. The estimate should make the base preparation and drainage work visible alongside the selected pavers.
+## Compare the removal work and the finished elevations
 
-## What changes the price and schedule
+Use the same drawing when comparing estimates. In Wellington, our scope began with hand-removal of dirt and sod. In Lake Worth Beach, it began with demolition and excavation of concrete up to the steps. Have each contractor name what will be removed and where demolition stops, including disposal in the written scope.
 
-Area matters, but access can change the labor substantially. Moving excavated soil through a narrow side yard is different from working beside an open access route. Removing an existing surface adds work. So does correcting ground conditions that cannot support the planned base.
+Ask whether the estimate covers the proposed base thickness and the full edge detail. Is the gutter connection included? Are step-face finishes included, and what landing height is being priced? If existing conditions require a change, how will you approve the revised work?
 
-Compare estimates against the same drawing and construction scope. Look for excavation and disposal, the specified base preparation, and how edges and drainage will be handled. Material allowances should identify the product being priced. A lower total tells you little if important work has been left undefined.
-
-Schedule depends on written approvals and material availability as well as site conditions. Changing the pattern after approval can affect ordering or require another review. Weather can also interrupt excavation and compaction. Ask what remains unresolved before accepting a proposed start date.
-
-For an established home, the value of the work is in a patio that belongs with the property and remains useful over time. Attractive pavers cannot compensate for poor support beneath them. No contractor can promise a particular increase in resale value from the patio alone.
-
-For your project, [schedule a paver patio consultation in Palm Beach Gardens](/services/patios/palm-beach-gardens/). Pavers of Palm Beach will visit the property and take measurements, then provide a written, itemized estimate covering the proposed work and approval process.
-
-A well-planned patio starts with an acceptable design and ends with a surface supported from below. Settle the community requirements early, document the same project for the city, and give the base the attention it deserves. The finished patio should feel like part of the home.
+Before accepting a start date, ask which approvals or product selections remain unresolved and how site access will be handled. For your project, [schedule a paver patio consultation in Palm Beach Gardens](/services/patios/palm-beach-gardens/). Pavers of Palm Beach will visit and measure the area, then provide a written, itemized estimate covering the proposed work and approval process.
