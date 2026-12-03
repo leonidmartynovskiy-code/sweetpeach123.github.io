@@ -15,7 +15,7 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
-const { title, seoTitle, description, heroImage, pubDate } = post.data;
+const { title, seoTitle, description, heroImage, pubDate, updatedDate } = post.data;
 
 // Lighter WebP copies from tools/hero_variants.py, matched to the source bytes;
 // without both copies the page keeps the original image only.
@@ -27,9 +27,12 @@ const heroSrcset = heroHash && [720, 1200].every((w) => existsSync(`public/image
 
 const canonical = new URL(`/blog/${post.data.slug}/`, Astro.site).href;
 const ogImage = new URL(heroImage, Astro.site).href;
-const dateLabel = new Intl.DateTimeFormat('en-US', {
+const dateFormat = new Intl.DateTimeFormat('en-US', {
   month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York',
-}).format(pubDate);
+});
+const dateLabel = dateFormat.format(pubDate);
+// Shown only for a substantive rewrite on the same URL (updatedDate in frontmatter).
+const updatedLabel = updatedDate && updatedDate > pubDate ? dateFormat.format(updatedDate) : '';
 
 // Default Article JSON-LD generated from frontmatter. To use your own
 // schema.json instead, replace the object below with its contents.
@@ -40,6 +43,7 @@ const articleSchema = {
   description,
   image: ogImage,
   datePublished: pubDate.toISOString(),
+  ...(updatedLabel ? { dateModified: updatedDate.toISOString().slice(0, 10) } : {}),
   mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
   author: { '@type': 'Organization', name: 'Perfect Pavers of Palm Beach' },
   publisher: {
@@ -107,7 +111,7 @@ const breadcrumbSchema = {
 }`}></style>}
   <article class="post">
     <header class="post-head wrap">
-      <div class="eyebrow" style="color:var(--brass-dark)">Journal &middot; {dateLabel}</div>
+      <div class="eyebrow" style="color:var(--brass-dark)">Journal &middot; {dateLabel}{updatedLabel && <> &middot; Updated {updatedLabel}</>}</div>
       <h1>{title}</h1>
       <p class="post-dek">{description}</p>
     </header>

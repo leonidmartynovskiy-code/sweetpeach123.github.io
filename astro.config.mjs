@@ -19,11 +19,14 @@ function blogLastmod() {
     if (!slug) continue;
     let log;
     try {
-      log = execFileSync('git', ['log', '-1', '--format=%cI', '--', `${dir}/${file}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+      log = execFileSync('git', ['log', '--format=%cI %s', '--', `${dir}/${file}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
     } catch {
       return new Map();
     }
-    if (log) map.set(`${SITE}/blog/${slug}/`, log);
+    // Commits marked [no-lastmod] change only page metadata (for example the "Updated" date
+    // of an earlier rewrite), not the article text, so they must not move lastmod.
+    const line = log.split('\n').find((l) => l && !l.includes('[no-lastmod]'));
+    if (line) map.set(`${SITE}/blog/${slug}/`, line.split(' ')[0]);
   }
   return map;
 }
