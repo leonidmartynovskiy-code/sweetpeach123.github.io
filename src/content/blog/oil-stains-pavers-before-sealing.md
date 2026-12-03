@@ -4,6 +4,7 @@ seoTitle: "Oil Stains on Pavers: Assessment Before Sealing"
 description: "Assess suspected oil stains on concrete pavers before sealing. Review the source, old coatings, treatment tests and remaining marks in a clear written scope."
 slug: "oil-stains-pavers-before-sealing"
 pubDate: "2026-10-09T08:30:00-04:00"
+updatedDate: 2026-11-18
 heroImage: "/images/oil-stains-pavers-before-sealing.jpg"
 draft: false
 ---

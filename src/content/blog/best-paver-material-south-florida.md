@@ -4,6 +4,7 @@ seoTitle: "Pavers for South Florida: How to Choose a Material"
 description: "Choose pavers for a South Florida pool deck, patio or driveway by checking the exact product, surface samples, drainage, installation scope and care."
 slug: "best-paver-material-south-florida"
 pubDate: 2026-08-21
+updatedDate: 2026-11-12
 heroImage: "/images/best-paver-material-south-florida.jpg"
 draft: false
 ---

@@ -4,6 +4,7 @@ seoTitle: "Rust Stains on Pavers: What to Check Before Sealing"
 description: "Check stain patterns, paver material and past treatments before sealing. Learn what a test area can establish and what belongs in a written cleaning scope."
 slug: "rust-stains-pavers-before-sealing"
 pubDate: "2026-10-03T08:30:00-04:00"
+updatedDate: 2026-11-26
 heroImage: "/images/rust-stains-pavers-before-sealing.jpg"
 draft: false
 ---

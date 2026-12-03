@@ -4,6 +4,7 @@ seoTitle: "Driveway Pavers in Wellington: Replacement and Acreage"
 description: "Plan a Wellington driveway replacement on a standard or acreage lot, with permit questions and real concrete and porcelain paver projects."
 slug: "driveway-pavers-wellington"
 pubDate: 2026-09-18
+updatedDate: 2026-12-01
 heroImage: "/images/driveway-pavers-wellington.jpg"
 draft: false
 ---

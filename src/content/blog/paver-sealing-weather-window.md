@@ -4,6 +4,7 @@ seoTitle: "Paver Sealing Weather Window: Is the Surface Ready?"
 description: "Plan concrete paver sealing after rain or washing. Confirm readiness, rain protection, reopening milestones and a written plan for weather interruptions."
 slug: "paver-sealing-weather-window"
 pubDate: "2026-10-07T08:30:00-04:00"
+updatedDate: 2026-11-21
 heroImage: "/images/paver-sealing-weather-window.jpg"
 draft: false
 ---

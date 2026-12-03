@@ -4,6 +4,7 @@ seoTitle: "Shellstone Pavers for Palm Beach County Homes"
 description: "Compare natural shell stone and shell-look concrete pavers for Palm Beach County, with two driveway jobs and questions about samples, installation and care."
 slug: "shellstone-pavers-south-florida"
 pubDate: 2026-07-13
+updatedDate: 2026-12-02
 heroImage: "/images/shellstone-pavers-south-florida.jpg"
 draft: false
 ---

@@ -4,6 +4,7 @@ seoTitle: "Pool Deck Remodel in Palm Beach Gardens: Compare Options"
 description: "Plan a pool deck remodel in Palm Beach Gardens. Compare local repair, replacement and slab overlay, with clear checks and approval points for hidden work."
 slug: "pool-deck-replacement-palm-beach-gardens"
 pubDate: "2026-10-02T08:30:00-04:00"
+updatedDate: 2026-11-16
 heroImage: "/images/pool-deck-replacement-palm-beach-gardens.jpg"
 draft: false
 ---

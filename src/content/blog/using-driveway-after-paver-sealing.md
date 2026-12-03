@@ -4,6 +4,7 @@ seoTitle: "Using Your Driveway After Paver Sealing: Access Planning"
 description: "Plan parking and household access after concrete paver sealing. Separate foot and vehicle reopening, account for weather, and get clear installer instructions."
 slug: "using-driveway-after-paver-sealing"
 pubDate: "2026-10-05T08:30:00-04:00"
+updatedDate: 2026-11-22
 heroImage: "/images/using-driveway-after-paver-sealing.jpg"
 draft: false
 ---

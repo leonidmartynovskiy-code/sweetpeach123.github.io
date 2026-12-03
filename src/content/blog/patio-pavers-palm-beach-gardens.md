@@ -4,6 +4,7 @@ seoTitle: "Patio Pavers Palm Beach Gardens | Pavers of Palm Beach"
 description: "Plan patio pavers in Palm Beach Gardens with permit guidance and two county projects covering base preparation, downspouts and step heights."
 slug: "patio-pavers-palm-beach-gardens"
 pubDate: 2026-09-17
+updatedDate: 2026-12-03
 heroImage: "/images/patio-pavers-palm-beach-gardens.jpg"
 draft: false
 ---

@@ -4,6 +4,7 @@ seoTitle: "Palm Beach Gardens Paver Cleaning: Repair or Wash First?"
 description: "Decide whether your Palm Beach Gardens pavers need cleaning or localized repair, then compare the cleaning, re-sanding and sealing work in a written proposal."
 slug: "paver-cleaning-repair-palm-beach-gardens"
 pubDate: "2026-10-01T08:30:00-04:00"
+updatedDate: 2026-11-10
 heroImage: "/images/paver-cleaning-repair-palm-beach-gardens.jpg"
 draft: false
 ---

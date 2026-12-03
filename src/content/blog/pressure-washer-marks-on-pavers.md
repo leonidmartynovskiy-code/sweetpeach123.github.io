@@ -4,6 +4,7 @@ seoTitle: "Pressure Washer Marks on Pavers: Assess Before Sealing"
 description: "See bands or arcs after washing concrete pavers? Record the surface and treatment history, request an inspection, and agree on a trial before further work."
 slug: "pressure-washer-marks-on-pavers"
 pubDate: "2026-10-13T09:09:58-04:00"
+updatedDate: 2026-11-25
 heroImage: "/images/pressure-washer-marks-on-pavers.jpg"
 draft: false
 ---

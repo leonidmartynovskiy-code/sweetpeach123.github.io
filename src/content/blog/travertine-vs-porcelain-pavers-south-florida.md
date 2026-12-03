@@ -4,6 +4,7 @@ seoTitle: "Porcelain vs Travertine: Pool Deck Samples & Quotes"
 description: "Compare porcelain vs travertine pool deck pavers by outdoor finish, wet and dry samples, sun exposure, care requirements and complete installation scope."
 slug: "travertine-vs-porcelain-pavers-south-florida"
 pubDate: 2026-08-13
+updatedDate: 2026-11-11
 heroImage: "/images/travertine-vs-porcelain-pavers-south-florida.jpg"
 draft: false
 ---

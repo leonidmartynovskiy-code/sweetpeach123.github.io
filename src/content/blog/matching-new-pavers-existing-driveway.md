@@ -4,6 +4,7 @@ seoTitle: "Matching New Pavers to an Existing Driveway or Patio"
 description: "Compare samples for a driveway or patio addition. Plan the join, retained pavers and drainage, then approve the material and visible contrast before ordering."
 slug: "matching-new-pavers-existing-driveway"
 pubDate: "2026-10-11T08:30:00-04:00"
+updatedDate: 2026-11-27
 heroImage: "/images/matching-new-pavers-existing-driveway.jpg"
 draft: false
 ---

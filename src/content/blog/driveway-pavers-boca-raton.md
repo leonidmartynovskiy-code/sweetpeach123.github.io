@@ -4,6 +4,7 @@ seoTitle: "Driveway Paver Installation in Boca Raton | Scope Guide"
 description: "Plan driveway paver installation in Boca Raton: decide what stays, check levels and approvals, and compare quotes with the same replacement boundaries."
 slug: "driveway-pavers-boca-raton"
 pubDate: 2026-09-21
+updatedDate: 2026-11-17
 heroImage: "/images/driveway-pavers-boca-raton.jpg"
 draft: false
 ---

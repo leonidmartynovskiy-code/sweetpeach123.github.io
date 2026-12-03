@@ -4,6 +4,7 @@ seoTitle: "Paver Sealer Finish: Approve a Cured Test Area"
 description: "Choose a finish for concrete pavers by comparing cured color and sheen on your own property, checking coating compatibility and recording a clear approval scope."
 slug: "paver-sealer-finish-test"
 pubDate: "2026-10-04T08:30:00-04:00"
+updatedDate: 2026-11-19
 heroImage: "/images/paver-sealer-finish-test.jpg"
 draft: false
 ---

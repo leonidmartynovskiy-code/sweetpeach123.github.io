@@ -4,6 +4,7 @@ seoTitle: "Paver Pad Near an Air Conditioner: Support and Access"
 description: "Can a paver pad support an AC unit? Plan the equipment support with your HVAC contractor and keep patio edges, drainage and service access in the discussion."
 slug: "patio-pavers-air-conditioner-access"
 pubDate: "2026-11-05T08:30:00-05:00"
+updatedDate: 2026-11-29
 heroImage: "/images/patio-pavers-air-conditioner-access.jpg"
 draft: false
 ---

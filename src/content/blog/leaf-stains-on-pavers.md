@@ -4,6 +4,7 @@ seoTitle: "Leaf Stains on Pavers: Causes and Safe Removal"
 description: "Leaves can leave tannin marks on wet pavers. Learn what to try first, when to use an organic stain cleaner and how to assess the dry result."
 slug: "leaf-stains-on-pavers"
 pubDate: "2026-10-15T08:30:00-04:00"
+updatedDate: 2026-11-30
 heroImage: "/images/leaf-stains-on-pavers.jpg"
 draft: false
 ---

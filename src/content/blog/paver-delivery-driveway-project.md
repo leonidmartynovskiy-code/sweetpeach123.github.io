@@ -4,6 +4,7 @@ seoTitle: "Paver Delivery & Old Concrete Removal for Your Driveway"
 description: "Plan old concrete removal, base rock and paver delivery for your driveway. Agree on truck access, debris disposal and a clear route for your household."
 slug: "paver-delivery-driveway-project"
 pubDate: "2026-10-12T08:30:00-04:00"
+updatedDate: 2026-11-28
 heroImage: "/images/paver-delivery-driveway-project.jpg"
 draft: false
 ---

@@ -4,6 +4,7 @@ seoTitle: "Pavers vs Concrete in Florida: Repairs, Care and Cost"
 description: "Are pavers better than concrete in Florida? Compare repair access, maintenance, drainage, samples and quote scope for your driveway, patio or pool deck."
 slug: "pavers-vs-concrete-south-florida"
 pubDate: 2026-07-07
+updatedDate: 2026-11-15
 heroImage: "/images/pavers-vs-concrete-south-florida.jpg"
 draft: false
 ---

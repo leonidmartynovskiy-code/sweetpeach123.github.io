@@ -4,6 +4,7 @@ seoTitle: "Patio Pavers in Wellington: Compare Installation Estimates"
 description: "Compare patio pavers estimates in Wellington using measured scope, allowances, drainage checks and permit responsibilities before choosing an installer."
 slug: "paver-patio-estimate-wellington"
 pubDate: 2026-09-30
+updatedDate: 2026-11-20
 heroImage: "/images/paver-patio-estimate-wellington.jpg"
 draft: false
 ---

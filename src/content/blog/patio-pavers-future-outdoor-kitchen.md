@@ -4,6 +4,7 @@ seoTitle: "Patio Pavers Before an Outdoor Kitchen: Plan the Footprint"
 description: "Installing patio pavers before a fixed outdoor kitchen? Plan the footprint, trade access, support decisions and future rework before agreeing the scope."
 slug: "patio-pavers-future-outdoor-kitchen"
 pubDate: "2026-11-04T08:30:00-05:00"
+updatedDate: 2026-11-24
 heroImage: "/images/patio-pavers-future-outdoor-kitchen.jpg"
 draft: false
 ---
