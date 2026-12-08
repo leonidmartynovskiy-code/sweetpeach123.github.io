@@ -4,6 +4,18 @@ Options -Indexes
 # Force a clean 404 for anything that isn't a real file or directory,
 # before Bluehost's default handler turns it into a 500.
 RewriteEngine On
+
+# One public host (2026-12-08, Vasily technical): 301 www and plain http to
+# https://paversofpalmbeach.com, keeping path and query. Canonical tags already
+# point there. ACME/AutoSSL validation under /.well-known is left untouched.
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{HTTP_HOST} ^www\.paversofpalmbeach\.com$ [NC]
+RewriteRule ^ https://paversofpalmbeach.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteCond %{HTTP_HOST} ^paversofpalmbeach\.com$ [NC]
+RewriteRule ^ https://paversofpalmbeach.com%{REQUEST_URI} [R=301,L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ - [R=404,L]
