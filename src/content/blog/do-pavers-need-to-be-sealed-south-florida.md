@@ -47,7 +47,7 @@ Our Boynton Beach job included travertine repair and joint maintenance with no s
 
 ## Choosing a finish and checking pool-deck traction
 
-Review a cured sample on your own pavers before approving a finish. A [paver sealer finish test](/blog/paver-sealer-finish-test/) lets you judge the proposed appearance on the existing surface, including any color change.
+Review a cured sample on your own pavers before approving a finish. A [paver sealer finish test](/blog/paver-sealer-finish-test/) lets you judge the proposed appearance on the existing surface, including any color change. If you want your stone to keep its matte appearance, our guide to [sealing a natural stone pool deck without shine in Boca Raton](/blog/seal-natural-stone-pool-deck-without-shine-boca-raton/) explains penetrating treatments and what to approve in a test area.
 
 The [Techniseal iN Natural Look technical sheet](https://www.techniseal.com/pub/media/catalog/product/pdf/techniseal_pro_prot_in_natural_look_60305100_us_pro_en.pdf) describes a penetrating, non-film-forming product intended to preserve a natural appearance. It states that the product will not make the surface more slippery and requires testing a small hidden area of about 4 square feet. That statement does not certify a finished pool deck as slip-proof.
 
