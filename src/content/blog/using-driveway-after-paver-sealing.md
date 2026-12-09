@@ -38,7 +38,7 @@ Keep the selected product name and its pedestrian and vehicle reopening instruct
 
 ## Match the closure to the written work scope
 
-The [cleaning and sealing service overview](/services/clean-seal/) distinguishes cleaning, joint re-sanding and sealing. Ask which work is included and which areas will be unavailable during each part. Mark the driveway, garage threshold, front walk and any connecting path on a sketch so everyone discusses the same boundaries.
+The [cleaning and sealing service overview](/services/clean-seal/) distinguishes cleaning, joint re-sanding and sealing. Ask which work is included and which areas will be unavailable during each part. Mark the driveway, garage threshold, front walk and any connecting path on a sketch so everyone discusses the same boundaries. If your visit includes re-sanding without new sealer, our guide to [how long to stay off pavers after polymeric sand in Delray Beach](/blog/stay-off-pavers-after-polymeric-sand-delray-beach/) explains the separate waiting periods for walking and driving.
 
 CMHA's [Cleaning, Sealing and Joint Sand Stabilization of Interlocking Concrete Pavement](https://www.cmha.org/resource/pav-tec-005/) advises using treatments intended for concrete pavers and following product instructions. It also explains that neither sealers nor joint sand stabilizers increase the system's load-bearing capacity. Reopening the coating therefore does not authorize a load the underlying installation cannot support.
 
