@@ -54,7 +54,7 @@ On one of our jobs in Royal Palm Beach in October 2026, the [driveway work](/ser
 
 Decide where cars will be parked before the truck arrives and how people will reach the door from there. Tell the installer about mobility needs, school pickups, pet access or scheduled household deliveries. Ask for a revised route if the proposed one requires stepping around pallets or crossing an active unloading area.
 
-If your property has an HOA, gate staff or another access arrangement, ask what delivery access, booking or vehicle restrictions apply to your address. Confirm who communicates them to dispatch. Before proposing a public street or sidewalk for storage, ask which approval is required and who obtains it. Keep lawns, tree areas and drains out of an improvised staging plan.
+If your property has an HOA, gate staff or another access arrangement, ask what delivery access, booking or vehicle restrictions apply to your address. Confirm who communicates them to dispatch. Before proposing a public street or sidewalk for storage, ask which approval is required and who obtains it. Keep lawns, tree areas and drains out of an improvised staging plan. If your home is in a gated community, plan [gate access and crew parking for your paver remodel](/blog/gated-community-paver-remodel-access/) alongside the delivery location.
 
 If the front walk or patio is also changing, review the relevant [paver services in Palm Beach Gardens](/service-areas/palm-beach-gardens/) when defining the combined scope. Ask whether those work areas need the same storage space or will close the alternative entrance you were counting on.
 
