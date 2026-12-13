@@ -78,7 +78,7 @@ Approval of a cleaning result is not automatic approval of a coating. If sealing
 
 ## Separate the tasks in your proposal
 
-Cleaning, joint restoration, old-coating work and replacement units should be identifiable wherever they are included. Ask which are excluded and what finding would trigger a separate estimate. A finished photograph does not establish a suitable product, repair method or likely result for the marks at your property.
+Cleaning, joint restoration, old-coating work and replacement units should be identifiable wherever they are included. Ask which are excluded and what finding would trigger a separate estimate. A finished photograph does not establish a suitable product, repair method or likely result for the marks at your property. If individual clay pavers still show scratches after drying, see how to [inspect scratched clay pavers and choose whether to flip or replace them](/blog/scratched-clay-pavers-inspect-dry/).
 
 Our November 2026 Jobber notes for a repeat client in Palm Beach Gardens show how one written scope identified the tasks and their areas. Repair covered 250 sq ft along the left side of the driveway: shifted pavers were lifted and relaid, the base was topped up and compacted, and the concrete edge restraint was renewed. The client's existing pavers were reused. Washing, joint re-sanding and application of a semi-gloss sealer followed on the 1,042 sq ft front area, with each task identified separately in the same scope.
 
