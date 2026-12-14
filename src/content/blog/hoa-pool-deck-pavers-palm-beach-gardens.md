@@ -66,7 +66,7 @@ Decide whether you prefer to wait for the selected material or reconsider the fi
 
 ## Keep the city submission consistent with the selection
 
-Confirm the actual pool deck scope with the city's Building Division. Its [Residential Flatwork, Slab checklist](https://www.pbgfl.gov/DocumentCenter/View/23377/Flatwork-Slab) is a general reference, not a declaration that every replacement follows that classification. It lists an application, structural or engineer plans, and a property survey. Reviews include Building Structural and Development Compliance, with Engineering if applicable. An HOA approval letter is required when the plan reviewer specifies it. Additional requirements may apply.
+Confirm the actual pool deck scope with the city's Building Division. Its [Residential Flatwork, Slab checklist](https://www.pbgfl.gov/DocumentCenter/View/24283/Flatwork-Slab) is a general reference, not a declaration that every replacement follows that classification. It lists an application, structural or engineer plans, and a property survey. Reviews include Building Structural and Development Compliance, with Engineering if applicable. An HOA approval letter is required when the plan reviewer specifies it. Additional requirements may apply.
 
 Use the same replacement boundary and material selections wherever they appear in the city and association submissions. Resolve a change in one package before letting the other describe an outdated design. Obtain the permissions required for your project before work begins.
 
