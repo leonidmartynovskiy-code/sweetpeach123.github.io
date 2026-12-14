@@ -1,82 +1,102 @@
 ---
-title: "Pool Deck Remodel in Palm Beach Gardens: Repair, Lift or Overlay?"
-seoTitle: "Pool Deck Remodel in Palm Beach Gardens: Compare Options"
-description: "Plan a pool deck remodel in Palm Beach Gardens. Compare local repair, replacement and slab overlay, with clear checks and approval points for hidden work."
+title: "Pool Deck Remodel in Palm Beach Gardens: Repair or Resurfacing?"
+seoTitle: "Pool Deck Remodel or Resurfacing in Palm Beach Gardens"
+description: "Choose pool deck repair, lift-and-relay, resurfacing over a sound slab or replacement in Palm Beach Gardens. Coordinate coping and drains first."
 slug: "pool-deck-replacement-palm-beach-gardens"
 pubDate: "2026-10-02T08:30:00-04:00"
-updatedDate: 2026-11-16
+updatedDate: 2026-12-14
 heroImage: "/images/pool-deck-replacement-palm-beach-gardens.jpg"
 draft: false
 ---
 
-A pool deck remodel in Palm Beach Gardens starts with deciding what can remain. Consider localized repair for a limited problem whose cause has been assessed, lifting and replacing pavers when broader work is needed, and an overlay only when an existing concrete slab suits the proposed system. None of these routes can be approved from a photograph. Unknown support, movement or unresolved drainage calls for investigation before installation is authorized.
+A pool deck remodel in Palm Beach Gardens can mean localized repair, lift-and-relay of existing pavers, resurfacing over a sound concrete slab, or full replacement. Choose repair when an assessed problem is limited to part of the deck. Lift-and-relay gives access to correct support beneath reusable pavers. An overlay keeps a suitable concrete slab and adds a new surface. When the slab or its drainage needs correction, resolve that work before choosing resurfacing. Replacement suits a scope that requires removing the existing assembly.
 
-For [pool deck pavers installation in Palm Beach Gardens](/services/pool-decks/palm-beach-gardens/), compare what each proposal removes, retains, and changes. The finish matters, but it comes after deciding how the replacement will meet your home and pool.
+For [pool deck pavers installation in Palm Beach Gardens](/services/pool-decks/palm-beach-gardens/), compare what each proposal removes and retains. Record the finished height at the pool edge before selecting the new assembly.
 
 *Hero image: AI-generated illustration of a deck, coping, and doorway junction, not a documented project.*
 
 ## Identify the existing layers
 
-Ask the estimator to name the existing layers and explain how they were identified. Old invoices or construction photographs can help. If nobody knows what lies beneath the visible surface, record that uncertainty instead of letting the proposal quietly assume a suitable base.
+Start with the visible surface and the material supporting it. A deck of individual pavers over a compacted base presents a different scope from pavers over a concrete slab. Record how those layers were identified, using construction photographs or earlier job documents where available. If the support remains unknown, include inspection or limited removal before committing to the installation method.
 
-Be precise about overlay: here it means new pavers installed over an existing concrete slab. A decorative coating or a new surface over loose old pavers is a different proposal. Have the contractor describe the proposed assembly in writing before comparing estimates.
+Here, overlay means new pavers installed over an existing concrete slab. A decorative coating is a separate system, and covering loose old pavers is outside the concrete-slab overlay described below.
 
 ## Choose a route after assessment
 
-### Localized repair
+### Repair a defined area
 
-Start here if the problem appears limited. Ask whether an on-site assessment supports repairing that area while retaining the surrounding deck. Define the repair boundary and whether replacement pavers are available. If the cause is unknown, a depression keeps returning or movement extends beyond the proposed patch, pause for further assessment before agreeing to another spot repair.
+A localized repair can retain the surrounding deck while correcting an assessed problem beneath selected pavers. For one of our Greenacres jobs in June 2026, we lifted sunken and shifted travertine in selected areas. The work included regrading and compacting the base, then relaying the existing pavers over a compacted sand bed. We replaced the hand-troweled edge restraint where it had been lifted and re-sanded the joints.
 
-### Lift and replace
+A repair scope marks the affected area and the support correction beneath it. If a depression keeps returning or movement extends beyond that boundary, investigate the wider area before authorizing another patch.
 
-Compare this route when the assessed correction needs access beneath a wider area, or your desired finish requires broader replacement. Lifting pavers exposes the support; it does not establish that every underlying layer needs replacement or can remain. Ask what findings will determine whether the base is retained, corrected or replaced.
+### Lift and relay, or replace the assembly
 
-### Overlay a concrete slab
+Lift-and-relay is a route for retaining suitable existing pavers while reaching the layers underneath. Broader replacement includes new material and the specified preparation beneath it. State whether the existing base will remain, be corrected or be removed after inspection.
 
-Consider this route only after assessing the slab, proposed finished heights and drainage for the chosen assembly. Stop if any remains unknown. Rule out the proposed overlay design if it cannot accommodate doors, coping, drains or gate operation, unless those conflicts are resolved in the scope. Unexplained movement or water collection needs assessment before the slab is covered.
+In one of our March 2026 pool deck scopes, we specified owner-supplied 24 x 24 x 1 1/4-inch limestone pavers over a 4-inch compacted rock base. The installation used a lattice pattern per plan, with a hidden edge restraint and mason sand joints. Removal of the old material was assigned to others, and the expected sub base was about 6 1/2 inches below final grade.
+
+That removal boundary belongs in the written scope when different crews handle preparation and installation. For a stone replacement, our [natural stone installation service in Palm Beach Gardens](/services/natural-stone/palm-beach-gardens/) is relevant to selecting the material and specifying its support. Record the actual assembly alongside the finish and pattern.
+
+### Keep maintenance separate from reconstruction
+
+One of our Palm Beach Gardens jobs in January 2026 involved pressure cleaning the back pool deck, re-sanding with mason sand and applying a water-based natural stone sealer. If your scope is surface care, [pool deck cleaning and sealing](/services/clean-seal/) covers that discussion. Where pavers have sunk or shifted, define the physical repair separately, as in the Greenacres example.
+
+## Pool deck resurfacing: overlay a sound slab
+
+Keeping a suitable concrete slab and covering it with thin concrete pavers is one pool deck resurfacing route. CMHA's [Thin Concrete Tile Pavers guide specification](https://www.cmha.org/resource/pav-gsp-021/) covers units generally 3/4 to 2 inches thick and describes overlays on concrete pool decks. The installation methods in this guide are intended for pedestrians only.
+
+On a concrete base, CMHA requires edge pavers secured with acrylic-fortified thin-set mortar or a polymer adhesive. The guide also describes installations with a thin screeded sand bed. It calls for surface drain inlets to be raised to the new deck level. Include those adjustments when comparing an overlay with removal and replacement.
+
+The slab must suit the proposed assembly, and the new height must work at the coping and adjoining surfaces. If the slab is moving or drainage remains unresolved, covering it is not the next step. Identify and correct the cause first, then decide whether the retained slab can support the proposed overlay. A layout that conflicts with a door track or prevents a gate from opening needs a revised detail before installation.
 
 ## Measure the junctions
 
-Walk the route from the sliding door to the pool and out through the gate. Ask the estimator to record existing and proposed finished heights at those junctions, including drain rims and any adjoining lanai or walkway. A general statement that everything will be made level is too vague to explain the intended result.
-
-Open the gate during the visit. Point out door tracks, access covers, and places where water has collected. Ask how the proposed work affects each feature, including anything that must be adjusted or replaced. Photograph these conditions before removal so they remain part of the conversation after the old deck is gone.
+Record existing and proposed finished heights from the sliding door to the pool and through the gate. Include drain rims and the adjoining lanai. Open the gate during measurement, and mark access covers on the plan. Photograph places where water has collected before removal changes the visible conditions.
 
 CMHA's [Application Guide for Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-010/) describes pool surrounds with surface and base drainage toward stormwater drains, drainage at bedding level, and a movement joint at the coping. Its overlay discussion also addresses bedding drainage over concrete. This is guidance for concrete pavers, not an engineering specification for travertine or approval of your existing slab.
 
-To discuss the alternatives, request a consultation through our [pool deck installation service](/services/pool-decks/). Ask for an on-site measurement of the deck and critical junctions, followed by a written scope identifying the proposed route, retained features, and questions still requiring assessment.
+To compare the applicable routes, arrange a consultation through our [pool deck installation service](/services/pool-decks/). Request measurements at these junctions and a written scope showing retained features, with unresolved support conditions identified for inspection.
 
-## Decide what happens to coping
+## If the pool is being remodeled too
 
-Coping is the finished edge around the pool. Decide whether keeping it is a preference or a firm boundary of the project. Ask what inspection is needed before that decision becomes part of the contract. If replacement is proposed, have the pool-edge work identified separately from the main deck area so its responsibilities are clear.
+For a project that includes resurfacing the pool interior, set the coping and waterline scope before fixing the deck's finished height. Identify who handles the pool interior and any plumbing work. Where coping is replaced, beam preparation comes before setting the new coping; coordinate the surrounding deck and drain heights with that edge. Include any waterline work in this discussion so the pool specialist and deck crew share the same work boundary.
 
-Tell the estimator about suspected leaks, past pool repairs, loose coping, or planned work on the pool interior. Ask which questions need a pool specialist and who coordinates that work. A deck proposal should identify whether pool equipment, plumbing, interior finishes, and related repairs are included or excluded.
+For one of our Boynton Beach jobs in August 2025, the scope paired replacement of old concrete pavers with new 24 x 24-inch, 2 cm Calacatta porcelain pavers. The specified bed was a compacted gunite sand and Portland mix, with standard colored grout in the deck joints and a hand-troweled concrete edge restraint.
 
-If you are considering travertine, our [natural stone installation service](/services/natural-stone/palm-beach-gardens/) is relevant to the material and edge-detail discussion. Review a physical sample beside the coping that will remain. Record the selected finish and pattern; do not treat the word travertine as a complete installation specification.
+The old concrete coping was removed, and the pool beam surface was prepared and built up so the new pavers would meet the existing surface height. Porcelain coping was thin-set to a mortar bed and grouted. The scope also replaced the old deco drain with a 1.7-inch Frontier drain with a removable top at the same location.
 
-The [travertine pool deck planning guide](/portfolio/hollywood-residence/) lists the material, coping and access questions to discuss before accepting a replacement scope. It is a planning guide, not a completed project record. Keep the desired look and the assessed construction approach as separate decisions until the proposal connects them.
+Pool cleaning was excluded from that proposal, which stated that the pool might have to be drained, cleaned and refilled by others. For a combined pool and deck remodel, assign those tasks before work starts and coordinate them with the pool specialist's scope.
 
-## Compare what the price includes
+### Choose drain access before the deck closes it in
 
-Give each bidder the same marked work boundary and identify access constraints. Compare removal, disposal, protection, preparation, installation and cleanup. Mark each item as included, separately priced, pending inspection or excluded. Then check the differences between routes:
+Our May 2025 Boynton Beach remodel specified porcelain coping shaped and beveled on site along an infinity edge. Its drain arrangement specified a deco drain hidden beneath a consistent 1/4-inch gap between pavers, and the proposal stated it would not be serviceable once installed. A separate 1.7-inch Frontier drain was specified along the lanai edge.
 
-- **Repair:** Identify the affected area, pavers to reuse or replace, corrections beneath it and the transition into the retained deck. Discuss any visible mismatch before accepting the finish.
-- **Lift and replace:** Identify the layers to remove and whether base correction is included or awaits inspection. Separate coping, drain and adjoining-surface adjustments from the main deck work.
-- **Slab overlay:** Identify slab preparation, the proposed assembly, bedding drainage and height adjustments. Avoid comparing its surface-material price with a replacement price that includes removal and corrections.
+Decide whether retained access is part of your drain requirement before selecting that detail. Put the access method on the drawing and carry it into the installation scope.
+
+That May remodel also included a continuous concrete footer for a future screen enclosure. If an enclosure is planned, resolve its support before completing the surrounding deck; our [pool deck and screen enclosure base guide](/blog/pool-deck-pavers-screen-enclosure-base/) addresses that junction. Keep the footer work visible in the scope even if the enclosure will be installed separately.
+
+## Compare what each scope includes
+
+Give each proposal the same marked work boundary. Identify who removes existing material and who prepares the exposed support. Include disposal and protection of the retained pool edge, then state which crew handles drain changes and adjoining surfaces.
+
+A material name does not tell you how it will be installed. For one of our Boynton Beach jobs in June 2026, owner-supplied porcelain pavers were sand set over a compacted base in a running bond. The scope included a hidden concrete edge restraint, owner-supplied polymeric sand and an owner-supplied deco drain. The August 2025 job used a gunite sand and Portland mix bed with grout. Compare the specified bed and joint treatment in each proposal, alongside the selected pavers.
+
+For repair, mark the pavers to reuse and the support correction. A replacement scope needs the removal depth and new assembly. For an overlay, record slab preparation and the changes required at drains and edges.
 
 ## Authorize hidden work in stages
 
-Agree on these steps before removal starts:
+Define investigation or initial removal before work begins, including its limits and responsibility for protecting the pool during a pause. After exposure, record the actual support with photographs and written findings. Identify what can remain and what needs correction.
 
-- **Before exposure:** Define any investigation or initial removal separately, including its price, limits and responsibility for protecting the pool and securing the work area during a pause.
-- **After exposure:** Request photographs and written findings about the actual substrate. Have the contractor explain what can remain, what needs correction and whether specialist assessment is needed. Photographs document findings; they do not replace that assessment.
-- **Before covering:** Approve the resulting route, correction scope, price and any schedule change in writing before extra work or installation proceeds. If condition, finished heights or drainage remain unresolved, keep that authorization pending. Initial removal approval should not become blanket approval for hidden repairs.
+Before the corrected area is covered, approve the resulting installation route and any added work in writing. The initial removal authorization should describe its own boundary, so a separate decision can address what is found underneath.
 
-## Confirm the local review
+## Check the city's Pool Plumbing & Decks requirements
 
-The City of Palm Beach Gardens' [Residential - Flatwork, Slab](https://www.pbgfl.gov/DocumentCenter/View/23377/Flatwork-Slab) checklist lists a property survey and structural/engineer plans. Use those documents to make the proposed layout and work boundary clear for review. It names Building Structural and Development Compliance review, with Engineering when applicable. An HOA approval letter is required when specified by the plan reviewer. The checklist is a general reference, and additional requirements may apply. Confirm the exact repair, replacement or overlay scope with the Building Division; this document alone does not determine whether your remodel requires a permit or qualifies for an exemption.
+The City of Palm Beach Gardens' [Residential - Pool Plumbing & Decks checklist](https://www.pbgfl.gov/DocumentCenter/View/24304/Pool-Plumbing-and-Decks) says alterations to pool piping or deck construction require permits. It directs applicants to describe effects on equipment, drainage or structural elements.
+
+The listed submittal includes a Universal Municipal Permit Application, trade plans/equipment specifications, and a property survey. Review includes Building Structural and Development Compliance, with Building Electrical when applicable. The listed inspections are Pool/Spa Deck and Final Building. An HOA approval letter is required when the plan reviewer specifies it.
+
+For a deck expansion combined with pool repairs, submit both scopes for review. The checklist says separate submission may be possible depending on the work and how the scopes relate. It is a general reference; the permit structure for the proposed project is determined through review.
 
 ## Bring the scope together
 
-If the replacement joins a patio or walkway, [paver services in Palm Beach Gardens](/service-areas/palm-beach-gardens/) can help you coordinate those connected areas. Identify the meeting point between surfaces even when the adjacent work will happen separately, so the deck estimate has a clear endpoint.
-
-For a [pool deck remodel consultation in Palm Beach Gardens](/services/pool-decks/palm-beach-gardens/), bring photographs, known construction history and preferences for retained coping. Request measurements and a written comparison of the applicable routes, including the findings needed to choose one and the approval point for any work revealed after removal.
+For a home in Palm Beach Gardens, [contact us about a pool deck remodel or resurfacing](/contact/) with photographs and any known construction history. Request an on-site assessment of the applicable routes, with measurements at the coping and drains. Include connected patio or walkway work in the marked boundary so the written proposal has a clear endpoint.
