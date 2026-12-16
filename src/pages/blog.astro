@@ -1,4 +1,6 @@
 ---
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync } from 'node:fs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 
@@ -6,6 +8,17 @@ import { getCollection } from 'astro:content';
 const published = (await getCollection('blog', ({ data }) =>
   import.meta.env.PROD ? data.draft !== true : true
 )).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+// Card images use the same WebP copies as the article hero (tools/hero_variants.py),
+// matched to the source bytes; without both copies the card keeps the original file.
+const cardSrcset = (heroImage: string) => {
+  const file = `public${heroImage}`;
+  if (!existsSync(file)) return '';
+  const hash = createHash('sha256').update(readFileSync(file)).digest('hex').slice(0, 12);
+  return [720, 1200].every((w) => existsSync(`public/images/_hero/${hash}-${w}.webp`))
+    ? `/images/_hero/${hash}-720.webp 720w, /images/_hero/${hash}-1200.webp 1200w`
+    : '';
+};
 
 const fmt = (d: Date) =>
   new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }).format(d);
@@ -38,15 +51,25 @@ const breadcrumbLd = {
 
     {published.length > 0 ? (
       <div class="pf-grid blog-grid">
-        {published.map((p) => (
+        {published.map((p, i) => {
+          const srcset = cardSrcset(p.data.heroImage);
+          return (
           <a class="pf" href={`/blog/${p.data.slug}/`}>
-            <div class="ph blog-card-ph"><img loading="lazy" decoding="async" src={p.data.heroImage} alt={p.data.title} width="600" height="430" /></div>
+            <div class="ph blog-card-ph">{srcset ? (
+              <picture>
+                <source type="image/webp" srcset={srcset} sizes="(max-width: 760px) calc(100vw - 40px), 600px" />
+                <img loading={i === 0 ? 'eager' : 'lazy'} decoding="async" src={p.data.heroImage} alt={p.data.title} width="600" height="430" />
+              </picture>
+            ) : (
+              <img loading={i === 0 ? 'eager' : 'lazy'} decoding="async" src={p.data.heroImage} alt={p.data.title} width="600" height="430" />
+            )}</div>
             <div class="post-cat">Journal &middot; {fmt(p.data.pubDate)}</div>
             <h3>{p.data.title}</h3>
             <p class="dek">{p.data.description}</p>
             <span class="read">Read the article <i>&rarr;</i></span>
           </a>
-        ))}
+          );
+        })}
       </div>
     ) : (
       <div class="blog-empty">
