@@ -45,6 +45,8 @@ For these calcareous stones, use mild, non-acidic cleaners. Acidic solutions can
 
 Our Boynton Beach job included travertine repair and joint maintenance with no sealer line. One job does not set a sealing rule for other stone surfaces. Our guide to [travertine and porcelain pavers](/blog/travertine-vs-porcelain-pavers-south-florida/) covers material differences for a replacement or extension.
 
+Clay brick with cement-grouted joints, such as Old Chicago, is a separate case: the Brick Industry Association does not recommend colorless coatings on clay paver surfaces. Our answer on [whether to seal a brick driveway after regrouting](/blog/seal-brick-driveway-after-regrouting/) covers grout curing, testing and the finish decision.
+
 ## Choosing a finish and checking pool-deck traction
 
 Review a cured sample on your own pavers before approving a finish. A [paver sealer finish test](/blog/paver-sealer-finish-test/) lets you judge the proposed appearance on the existing surface, including any color change. If you want your stone to keep its matte appearance, our guide to [sealing a natural stone pool deck without shine in Boca Raton](/blog/seal-natural-stone-pool-deck-without-shine-boca-raton/) explains penetrating treatments and what to approve in a test area.
