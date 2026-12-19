@@ -22,7 +22,7 @@ Do not assume every sealer forms a surface film. Gather the original material in
 
 For concrete pavers, CMHA's [Cleaning, Sealing and Joint Sand Stabilization of Interlocking Concrete Pavement](https://www.cmha.org/resource/pav-tec-005/) emphasizes identifying stains, testing products, preparing surfaces before sealing, and following product guidance. Confirm compatibility for the specific product, material and existing treatment. These concrete recommendations are not chemical directions for natural stone.
 
-An unidentified finish belongs on the proposal's unresolved-items list. Ask what information the contractor needs before recommending work, and whether the initial visit can resolve that question or requires further evaluation.
+An unidentified finish belongs on the proposal's unresolved-items list. Ask what information the contractor needs before recommending work, and whether the initial visit can resolve that question or requires further evaluation. If the old finish turns out to be intact rather than peeling, our guide to [resealing pavers over old sealer](/blog/reseal-pavers-over-old-sealer/) explains when a recoat can go over it.
 
 ## Build a history the assessor can use
 
