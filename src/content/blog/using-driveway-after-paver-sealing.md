@@ -105,6 +105,8 @@ Keep the handoff practical:
 
 Share the release with everyone using the property. Before moving a vehicle back, coordinate its route and parking position with the crew. Keep alternate parking available until that is settled. Heavy stationary planters and furniture need their own installer guidance about when and how to return them.
 
+For care after the surface reopens, our [paver sealing maintenance handover guide](/blog/paver-sealing-maintenance-handover/) explains which product details and care instructions to request and keep.
+
 ## If rain or an early crossing interrupts the plan
 
 If you notice a footprint, tire mark or unexpected change after rain, document it from an accessible area and contact the installer. Record what happened, where and when. Share photos without stepping onto the closed surface for a closer view.

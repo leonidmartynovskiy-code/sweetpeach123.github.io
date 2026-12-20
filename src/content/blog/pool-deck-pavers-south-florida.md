@@ -62,4 +62,6 @@ If you live in an HOA, factor it in early. Under Florida's HOA Act, associations
 
 For a South Florida pool deck, the smartest path is to choose by performance in our climate, in this order: pick a light color to keep the surface cool underfoot, confirm a real wet DCOF and an outdoor high-grip finish for safety near the water, and match the material's maintenance to your tolerance for sealing against salt and chlorine. Porcelain leans low-maintenance, travertine and shellstone offer the natural look at the cost of periodic sealing, and concrete pavers can work well in lighter colors with regular upkeep.
 
+Before you approve a material, look at a sample of the exact finish next to your coping and tile. Our [guide to pool deck paver samples](/blog/pool-deck-pavers-finish-samples/) explains what a sample can and cannot show. If the new deck keeps the existing skimmer, our [skimmer lid planning guide](/blog/pool-deck-pavers-skimmer-lid/) covers access and the pavers around it.
+
 If you want to walk your specific yard, sun exposure, and city's permit requirements with someone who installs these surfaces every week, see our [pool deck services](/services/pool-decks/) or browse finished projects in our [portfolio](/portfolio/).
