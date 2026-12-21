@@ -1,75 +1,110 @@
 ---
-title: "Driveway Paver Installation in Boca Raton: Plan the Scope"
-seoTitle: "Driveway Paver Installation in Boca Raton | Scope Guide"
-description: "Plan driveway paver installation in Boca Raton: decide what stays, check levels and approvals, and compare quotes with the same replacement boundaries."
+title: "Driveway Paver Installation in Boca Raton: Base, Edges and Scope"
+seoTitle: "Driveway Paver Installation in Boca Raton: Base and Edges"
+description: "See how Boca Raton driveway pavers are installed, from compacted base to joints, with details from our jobs and proposals plus sidewalk scope checks."
 slug: "driveway-pavers-boca-raton"
 pubDate: 2026-09-21
-updatedDate: 2026-11-17
+updatedDate: 2026-12-21
 heroImage: "/images/driveway-pavers-boca-raton.jpg"
 draft: false
 ---
 
 *Hero image: AI-generated illustration, not a photograph of a completed project.*
 
-Driveway paver installation in Boca Raton starts with deciding what to remove and what can stay. Full replacement deserves consideration when correcting support or finished levels requires work across the driveway. Keeping sound sections may be reasonable when their condition, elevations and connections fit the proposed installation. Have those decisions assessed and written into the scope before choosing a finish or comparing prices.
+Driveway paver installation in Boca Raton removes the old surface and builds a compacted base. CMHA recommends at least 6 inches of base for residential driveways on well-drained soils. Bedding sand is screeded before the pavers are laid. A concrete edge restraint holds the perimeter, and the joints are filled. Scope decisions come first: identify what stays and how the work meets the sidewalk and public right-of-way. Plan the water route before laying the surface, including any pipe beneath the new pavers.
 
-An assessment for [driveway paver installation in Boca Raton](/services/driveways/boca-raton/) should connect the demolition boundary, the street connection and the water route in one plan. The goal is a driveway that works with the surfaces around it.
+Request an assessment for [driveway paver installation in Boca Raton](/services/driveways/boca-raton/) to define the replacement boundaries and installation details in a written estimate.
+
+## What the installation involves
+
+### Removal and excavation
+
+One of our Boca Raton driveway jobs specified removal of the entire concrete driveway and flare while leaving the existing concrete sidewalk undisturbed. The scope included machine excavation and hauling off the removed material. In a separate driveway extension proposal, we specified excavation of soil and sod, with roots ground out using a stump grinder in the extension area.
+
+### A compacted base and an even sand bed
+
+CMHA's [Construction of Interlocking Concrete Pavements, PAV-TEC-002](https://www.cmha.org/resource/pav-tec-002/) recommends at least 6 inches of base for residential driveways on well-drained soils. Its colder-climate guidance calls for thicker bases on continually wet or weak soils. Bedding sand must not compensate for an uneven base.
+
+Our first job scope specified mechanically compacted lime rock. A Boca Raton proposal we wrote for about 1,771 square feet called for about 55 tons of lime rock, spread and mechanically compacted to a 6-inch base. The 6 inches is the thickness after compaction.
+
+### Laying concrete or porcelain pavers
+
+TEC-002 describes 2 3/8-inch concrete pavers for driveways. Our first job specified Diana Imperial porcelain pavers measuring 16 by 32 inches and 3 cm thick, with 1/8-inch spacers. The homeowner selected the pattern.
+
+The 1,771-square-foot proposal specified 3 cm porcelain pavers sand set on 1 inch of screeded bedding sand, also with 1/8-inch spacers. For a porcelain selection, use our [porcelain driveway pavers product check](/blog/porcelain-driveway-pavers-product-check/) to review the proposed units and installation system together.
+
+### Holding the edges
+
+CMHA's [Edge Restraints for Interlocking Concrete Pavements, PAV-TEC-003](https://www.cmha.org/resource/pav-tec-003/) explains that restraints hold concrete pavers together and prevent spreading under horizontal traffic forces. Its hidden concrete curb detail has pavers mortared on top, with a minimum 8-by-8-inch cross section for residential driveways and low-volume streets.
+
+The note limits its troweled concrete edge option to pedestrian use and light residential driveways. Acceleration, braking and turning can exceed that edge's capacity.
+
+Our first job scope specified open-edge borders mortar-set directly to compacted lime rock. It also listed an 8-by-8-inch poured concrete footer along the City of Boca Raton right-of-way section, described in our scope as required by city code.
+
+The larger proposal specified a hidden concrete restraint beneath border pavers along open edges. Border units were to be bonded with mortar and polymer-modified thinset on the compacted rock base.
+
+### Filling joints and compacting
+
+For concrete pavers, TEC-002 calls for dry joint sand and further plate compaction until the joints are full. This may require two or three passes.
+
+For the larger porcelain proposal, we specified polymeric sand swept into the joints and compacted with a plate compactor using a protective pad. The sand was to finish about 1/16 inch below the surface and be activated with water.
+
+### Scheduled crew visits
+
+For the first job, covering about 1,030 square feet, our crew visits were scheduled for June 9-15, 2026. The larger porcelain proposal had not yet been scheduled.
 
 ## Choose what stays before selecting pavers
 
-Full replacement means removing the existing driveway surface throughout the agreed footprint. The proposal must separately describe what happens to the base beneath it. Ask for this option when deterioration extends across the driveway, the layout will change, or retaining sections would prevent the proposed levels from working. The assessment should explain which conditions justify that scope.
+Full replacement removes the existing driveway surface throughout the agreed footprint. The scope should separately identify what happens underneath it. Our first job's scope paired removal of the concrete driveway and flare with installation of a mechanically compacted lime rock base. The retained sidewalk had its own boundary.
 
-Keeping part of an existing driveway is a different option. Identify the exact section to remain and how its edge will connect to the new work. Discuss whether the junction needs reconstruction, how the retained area will be protected during demolition, and whether the difference between old and new finishes is acceptable. A border can define that junction visually; it does not resolve a level or support problem.
+Our larger porcelain proposal made a different sidewalk decision: it included removal of the sidewalk at the new driveway entrance, together with the existing Chattahoochee finish. It also included excavation of sod and soil for the extension. A quote that says only "remove existing driveway" would leave those boundaries unclear.
 
-Keeping an adjacent surface and reusing the base beneath new pavers are also separate decisions. Any proposed base reuse needs its own assessment. Ask which assumptions can be checked before removal and which depend on exposing the underlying material.
+Mark the surfaces that will remain directly on the plan. Show where new work meets them and give each connection a proposed finished level. This makes a partial replacement or extension specific enough to compare with full replacement. Include protection of retained surfaces in the scope of demolition.
 
-If you are still deciding between surface systems, our [pavers versus poured concrete comparison](/blog/pavers-vs-concrete-south-florida/) explains the material choice. For either option, compare the same footprint and the same treatment of adjoining surfaces.
+Keeping an adjacent surface and reusing the material beneath new pavers are separate decisions. Describe proposed base reuse explicitly, including how its condition will be assessed when exposed. The installation still needs an even supporting base before the bedding sand goes down.
+
+If the surface choice is still open, our [pavers versus poured concrete comparison](/blog/pavers-vs-concrete-south-florida/) addresses that decision. Keep the same replacement footprint when comparing the two options so the material choice does not obscure differences in removal work.
 
 ## Measure the connections and trace the water
 
-A site visit should produce more than an area measurement. Walk the boundaries with the installer and mark the conditions that could change the work.
+Measure the new area and record its connections to retained surfaces. Give the garage entrance and sidewalk particular attention on the marked plan. Include the street edge and any existing walk that will meet the new driveway. The installer can then relate the excavation and proposed finished surface to those fixed connections.
 
-**Finished levels:** Identify the garage entrance, sidewalk, street edge and any retained walk or parking area. Ask how the proposed surface will meet each one. If keeping a section constrains the available levels, have the installer explain whether the design can accommodate it or the replacement boundary needs to move.
+Trace roof runoff separately from water falling on the driveway. In our larger proposal, a gutter downspout was to run beneath the new pavers through corrugated pipe to a 4-inch pop-up emitter outside the paved area. That pipe and outlet were part of the proposed work before the surface installation.
 
-**Water movement:** Point out where water collects and where roof runoff reaches the driveway. Photos taken after rain can help identify concerns for investigation. Ask where water is intended to go after installation and whether retained edges interrupt that route. Record any proposed drainage work separately so it is visible in the price.
+Show the intended outlet on the plan and describe the pipe work in the estimate. Keep its location visible when coordinating a new walkway or extension.
 
-**Support and access:** Flag settlement, loose edges and areas disturbed by previous utility work. Ask how these will be investigated. Identify the demolition route, equipment access and material storage area, including protection for surfaces that stay.
+Photos taken after rain can be brought to the site visit to point out areas for review. Mark any retained drain or surface where you want the team to examine the connection. The written proposal should resolve the intended water route alongside the finished levels.
 
-CMHA's [Construction of Interlocking Concrete Pavements, PAV-TEC-002](https://www.cmha.org/resource/pav-tec-002/) describes soil and base compaction, edge restraints and bedding as parts of concrete pavers installation. It cautions against using bedding sand to compensate for an uneven base. Ask how the proposed assembly fits the site's soil, vehicle use and drainage conditions.
-
-Request a site review through our [driveway pavers installation service](/services/driveways/). Bring your survey, drainage photos and a sketch of areas you hope to keep. Use the visit to establish replacement boundaries and identify unresolved conditions for the written estimate.
+Request a site review through our [driveway pavers installation service](/services/driveways/). Bring the survey and your marked replacement boundaries. We can discuss the connections and proposed drainage work as part of preparing the installation scope.
 
 ## Confirm the road jurisdiction and sidewalk boundary
 
 Boca Raton's [Driveway Design Affidavit](https://www.myboca.us/DocumentCenter/View/400/Driveway-Design-Standards-Affidavit-PDF-) asks applicants to confirm that the adjacent roadway is under city jurisdiction. It also asks whether sidewalk replacement is included. These are separate checks for the proposed work.
 
-Confirm the authority responsible for the road connection before settling the approval route. Then show the sidewalk boundary explicitly: what remains, what is proposed for replacement, and where the driveway meets it. Have the applicable requirements confirmed for that property. A driveway replacement quote should not leave sidewalk work implied.
+Confirm the authority responsible for the road connection before settling the approval route. Show the sidewalk boundary explicitly on the survey or site plan, with retained and proposed replacement sections identified. Carry the same boundary into the contract. Our first job's retained sidewalk and the larger proposal's sidewalk removal illustrate why the answer belongs in each property's scope.
 
 The city's [Permit Submittal Checklist - Driveway/Sidewalk](https://www.myboca.us/DocumentCenter/View/245/Driveway-andor-Sidewalk-PDF-) lists a contract and survey/site plan among the required documents. Coordinate their scope descriptions and confirm the current submission requirements with the city for the proposed project.
 
-If an association is involved, ask: Who prepares and submits the application? Which drawings, finish samples or other documents are requested? Who answers review comments, and who confirms the approved version before materials are ordered? Use that community's instructions to assign responsibilities.
+Our first job scope included a permit runner service for permit applications. The larger proposal included permit coordination. Put that responsibility in the written agreement so the owner knows who prepares the submission and responds to review comments. Where an association submission is part of the project, assign responsibility for that submission separately and use the community's instructions for its requested documents.
 
 ## Compare quotes against one marked plan
 
-Give each installer the same marked plan and ask for differences to be identified in writing. A total price is difficult to interpret when one proposal replaces the full entrance and another stops at the sidewalk or keeps an existing parking section.
+Give each installer the same marked footprint, including the sidewalk decision. Compare removal and disposal first. Then compare the proposed compacted base and the bedding course, keeping their materials and thicknesses separate.
 
-Check these items together:
+Check the paver specification against the joint treatment. The concrete and porcelain procedures above use different joint materials. The estimate should identify the chosen procedure and the edge construction, including any separate footer at the right-of-way.
 
-- **Removal and retained areas:** The measured replacement footprint, demolition limits, disposal, and protection of surfaces that remain. Identify sidewalk and street connection work separately.
-- **Underlying work:** What will be removed, retained or rebuilt below the surface; the proposed materials and compaction work; and how concealed conditions will be assessed.
-- **Finished installation:** The selected pavers, laying pattern, borders, edge restraints, joint material and treatment of transitions. Ask for product suitability for the intended vehicle use.
-- **Water and adjoining repairs:** Any drainage changes, adjustments at existing structures, and restoration of landscaping or irrigation disturbed by the work.
-- **Project responsibilities:** Preparation and submission of approval documents, applicable charges, site access arrangements, cleanup and the proposed sequence for returning the driveway to use.
+Keep drainage work visible in the comparison. A downspout pipe with an outlet is a distinct item from laying the surface above it. Include adjoining repairs and responsibility for approval documents in the same scope review.
 
-Ask for uncertain work to be identified as an allowance or exclusion, with a written method for documenting findings, pricing changes and obtaining your agreement. Do not let an unresolved base condition disappear inside a general phrase such as "complete installation."
-
-Where full replacement and partial retention both remain viable, request separate options against the same plan. Compare the work each includes, the connections each leaves in place and the conditions still awaiting investigation. A lower total may reflect a smaller scope; an expanded scope should have a clear reason.
+For a concealed condition that remains unresolved, write down how it will be assessed after removal and how any scope change will be documented for approval.
 
 ## Coordinate adjoining areas before ordering
 
-If the project includes a patio, our [patio pavers installation in Boca Raton](/services/patios/boca-raton/) can be part of the planning discussion. Specify its boundaries and intended use separately, even when finishes are coordinated. Confirm which approval documents need to show the combined work.
+In a driveway extension proposal we wrote for about 66 square feet, we specified 4-by-8-inch concrete pavers chosen to closely match the existing driveway's color, texture and finish. The proposal followed the existing pattern and included a flared transition to match the opposite side, with a standard concrete edge border along the extension.
 
-For a front walk or other connected outdoor area, our [Boca Raton hardscape services](/service-areas/boca-raton/) help identify the relevant service. Decide whether that area belongs in the current scope or will remain for a later project, and show how the driveway will meet it.
+Our guide to [matching new pavers to an existing driveway](/blog/matching-new-pavers-existing-driveway/) covers the matching decision. Keep the selected units and transition shape in the written scope so both are available for review before ordering.
 
-To plan your [driveway paver installation in Boca Raton](/services/driveways/boca-raton/), request an on-site assessment with our team. We will review the existing driveway and discuss the proposed work for a written estimate. Bring your preferred replacement boundaries and approval information so the conversation can address what stays, what changes and what needs further confirmation.
+Our first job also included removal of the Chattahoochee walkway to the front door and excavation for new walkway connections. Mark connected walks separately from the driveway footprint, especially where some existing surfaces will remain.
 
+If the work includes a patio, coordinate it through our [patio pavers installation in Boca Raton](/services/patios/boca-raton/). Give it a separate boundary and intended use even when the finishes are coordinated. Include the adjoining work in the plan used to define the project.
+
+To arrange your [driveway paver installation in Boca Raton](/services/driveways/boca-raton/), book an on-site assessment with our team. We will review the existing surfaces and discuss the proposed base and edge details for a written estimate. Bring your survey and preferred replacement boundaries so the scope can address the driveway's connections.
