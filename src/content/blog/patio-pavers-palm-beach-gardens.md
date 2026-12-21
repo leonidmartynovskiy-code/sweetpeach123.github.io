@@ -21,6 +21,8 @@ Put samples beside the existing pool coping and exterior walls. Show the propose
 
 If the patio will meet a walkway or pool deck, show the connection in the same plan. Our [pavers services throughout Palm Beach Gardens](/service-areas/palm-beach-gardens/) provide context for discussing related work during the site visit. Ask which surfaces are included and which will remain in place, including any edge that the new patio must meet.
 
+If you plan to add a fixed outdoor kitchen later, our guide to [patio pavers and a future outdoor kitchen](/blog/patio-pavers-future-outdoor-kitchen/) explains how to reserve its footprint and access during the first phase.
+
 ## Build the city permit package around the same plan
 
 The city's [Permit Documentation Requirements: Residential - Flatwork, Slab](https://www.pbgfl.gov/DocumentCenter/View/24283/Flatwork-Slab) lists a Universal Municipal Permit Application, Structural/Engineer Plans and a Property Survey. Review includes Building Structural and Development Compliance, with Engineering involved if applicable. It lists Footer/Slab and Final Building inspections, with the city identifying those that do not apply. The document is a general checklist and allows additional requirements during review. Confirm its applicability to the proposed patio scope with the city.

@@ -41,6 +41,8 @@ For your estimate, that means agreeing on what the contractor needs to inspect b
 
 A small repair deserves its own estimate. It does not automatically justify replacing the driveway. A clean-and-seal price also needs to make clear whether uneven areas will be corrected. When replacement is recommended, the explanation should identify what makes a limited repair unsuitable for your property.
 
+If the cleaning is part of getting ready to sell, our guide to [paver cleaning before listing your home](/blog/paver-cleaning-before-listing-home/) covers scheduling the work around photography and showings.
+
 ## Keep drainage on the agenda
 
 Palm Beach Gardens' [Community Services](https://www.pbgfl.gov/224/Community-Services) page lists stormwater systems among Public Works responsibilities and says its Streets and Stormwater unit maintains swales and canals. That is useful local context for asking where wash water will go. The page does not establish a discharge rule for your job or identify who maintains your property's drainage.

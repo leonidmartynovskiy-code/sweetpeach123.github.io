@@ -28,11 +28,15 @@ Give nearby features recognizable names:
 
 These names let you discuss a specific location when the proposal says protection is included. If stone itself is being considered for treatment, our guide to [cleaning stone beside concrete pavers](/blog/cleaning-stone-and-concrete-pavers/) covers that separate decision. Here, the question is what happens around the approved cleaning area.
 
+Fixed features need the same care. If the pavers run up to a built-in grill or counter, our guide to [cleaning pavers around an outdoor kitchen](/blog/clean-pavers-around-outdoor-kitchen/) explains where to draw the boundary at fixed cabinets and how grease-affected areas get reviewed.
+
 ## Record the condition you are starting with
 
 Photograph adjacent surfaces with the contractor before work begins. Pair a wider view showing location with closer views of existing scratches, chips, discoloration, worn paint or damaged foliage. Note door operation concerns and places where water has previously collected or entered. Record observations without guessing their cause.
 
 Keep the original files and share an agreed set with the person supervising the work. A picture of an unidentified scratch is difficult to compare later; a location label makes it useful. Include known recent painting, glass treatments, stone repairs or landscape work in the discussion. Missing information should remain marked as unknown, with responsibility assigned for resolving it before that area is exposed.
+
+If the residue already on your pavers came from recent work next door or on your own lot, our guide to [cleaning pavers after nearby construction](/blog/cleaning-pavers-after-nearby-construction/) covers how to document the earlier condition and divide responsibility for the cleanup.
 
 ## Ask how the contractor will check compatibility
 

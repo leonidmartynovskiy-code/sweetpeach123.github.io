@@ -22,6 +22,8 @@ Decide whether the project includes only the main deck or also a strip outside t
 
 Have the proposal identify retained enclosure components and name the person responsible for evaluating any enclosure concern. A paver replacement contract does not establish that enclosure work is included. Questions about structural connections belong with a qualified enclosure professional. If a proposed approach depends on changing the enclosure, settle that separate scope before accepting the deck price.
 
+If you are keeping the existing deck and only want it cleaned, our guide to [cleaning pavers inside a screen enclosure](/blog/cleaning-pavers-inside-screen-enclosure/) covers where the work stops at screens, frames and door tracks.
+
 ## Describe how the enclosure works today
 
 Tell the assessment team about a door that catches, visible damage to a rail, a torn screen, or a post that looks different from its neighbors. These are observations to investigate, not diagnoses. Photograph the enclosure condition and note whether a door problem is longstanding or something you have just noticed. Avoid assigning a cause from the appearance of adjacent pavers.

@@ -23,6 +23,8 @@ CMHA's [Cleaning, Sealing and Joint Sand Stabilization of Interlocking Concrete 
 
 Look at the entire color blend, including borders. A change you enjoy on a red unit may make a pale border more prominent than you expected. Decide whether you want to preserve that contrast, bring out subdued colors or keep the surface visually quiet.
 
+If the pavers look faded and you hope a color-enhancing product will bring them back, our guide to [faded pavers before a color-enhancing sealer](/blog/faded-pavers-before-color-enhancing-sealer/) explains what to check first.
+
 If you have not decided whether sealing belongs in the project, our guide to [whether pavers need to be sealed](/blog/do-pavers-need-to-be-sealed-south-florida/) addresses that earlier decision.
 
 ## Read beyond the finish name

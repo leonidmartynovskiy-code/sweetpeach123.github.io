@@ -59,6 +59,8 @@ Use the assessment to compare these possible scopes. They are choices to justify
 
 For a passage with a small visible patch, ask whether the estimate covers that patch, the full walkway or adjoining sections. Have the contractor mark the boundary in a photograph or sketch. Compare proposals using the same boundary, and ask what additional work would require your approval. Otherwise, similar service names can describe different jobs.
 
+Our guide to [cleaning one paver area or the whole surface](/blog/partial-area-paver-cleaning/) covers how to set that boundary and compare the result with the pavers left untreated.
+
 To organize that conversation, request a consultation through our [paver cleaning and sealing service](/services/clean-seal/). Send your location, photographs and known surface history. The next step is to arrange an assessment and discuss which work belongs in the proposal, which questions remain open and whether another specialist should be involved.
 
 ## What a written scope can establish

@@ -45,6 +45,8 @@ UF/IFAS's [Stormwater Runoff](https://gardeningsolutions.ifas.ufl.edu/care/flori
 
 Ask the professionals to assess the destination before you choose an extension, buried pipe, or revised patio boundary. Do not treat the presence of plants as proof that a particular area can receive the water. Moving the outlet toward the house or a neighboring property should never be a casual layout adjustment.
 
+Where a bed already sheds soil or mulch onto the existing pavers, our guide to [soil washing onto pavers](/blog/soil-washing-onto-pavers-before-cleaning/) separates cleaning the deposit from assessing why it keeps returning.
+
 Request a consultation through our [patio pavers planning and installation service](/services/patios/) with your sketch, observations, and any existing records. Use the visit to review the proposed footprint and identify questions needing specialist assessment, then ask for a written scope separating the patio work from gutter, downspout, and drainage work.
 
 ## Choose the surface with the installation plan
