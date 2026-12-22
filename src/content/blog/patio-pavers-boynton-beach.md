@@ -1,96 +1,126 @@
 ---
-title: "Patio Pavers in Boynton Beach: The 800-Square-Foot Decision"
-seoTitle: "Patio Pavers Boynton Beach | Pavers of Palm Beach"
-description: "Planning patio pavers in Boynton Beach? Learn how the 800-square-foot threshold, water management and city requirements affect your budget and schedule."
+title: "Patio Pavers in Boynton Beach: Installation and the 800-Square-Foot Rule"
+seoTitle: "Patio Pavers in Boynton Beach: Installation and Drainage"
+description: "Plan patio pavers in Boynton Beach with real local installation examples, base and drainage details, and the city's 800-square-foot drainage threshold."
 slug: "patio-pavers-boynton-beach"
 pubDate: 2026-09-22
+updatedDate: 2026-12-22
 heroImage: "/images/patio-pavers-boynton-beach.jpg"
 draft: false
 ---
 
-Boynton Beach treats ordinary pavers as impervious. When a proposed improvement reduces permeable land by more than 800 square feet, the city requires a professionally prepared drainage plan signed by a licensed engineer. That puts engineering on your shopping list alongside materials and labor. A 20-by-40-foot rectangle equals exactly 800 square feet; the published trigger is more than that. Extending the dining space and the pool surround together brings both footprints into the conversation before you settle the budget.
+A Boynton Beach concrete paver patio starts with a compacted base: CMHA recommends at least 4 inches after compaction for patios over well-drained soils. Above it are screeded bedding sand and the pavers, with edge restraint and filled joints completing the installation. Boynton Beach treats ordinary pavers as impervious. When a proposed improvement reduces permeable land by more than 800 square feet, the city requires a professionally prepared drainage plan. Plan the patio's supporting layers and water route together before choosing its final footprint.
 
-For [patio pavers installation in Boynton Beach](/services/patios/boynton-beach/), start with the grass you would cover and the path rain takes through your yard. Then choose the color and pattern.
+For [patio pavers installation in Boynton Beach](/services/patios/boynton-beach/), start with the area you want to use and the surfaces already there.
+
+## How we build a patio in Boynton Beach
+
+### Excavation and compacted base
+
+On one of our Boynton Beach patios completed in January 2026, we removed existing pavers, dirt and sod by hand, then graded and compacted the area. A July 2026 patio involved removing decorative rock before excavating for a 4-inch lime rock base. We mechanically compacted that base in lifts and screeded about 1 inch of bedding sand above it.
+
+CMHA's [Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/) recommends at least 4 inches of compacted base for patios over well-drained soils. It says bedding sand must not compensate for an uneven base and excludes masonry or mortar sand from bedding.
+
+For a porcelain back patio completed in February 2026, we excavated soil and sod and mechanically compacted a 4-inch rock base. We graded it to 2%, approximately 2 inches of drop every 8 feet. CMHA gives a minimum slope of 1.5% for its concrete paver installations.
+
+### Screen-enclosure footing before the finished surface
+
+The February project also included a new screen enclosure. We set existing pavers aside for reuse before the enclosure work. The footer was formed at 12 by 12 inches with two continuous #5 reinforcing bars and a ground wire, then poured after inspection. Bedding sand and the porcelain surface followed. The [screen-enclosure base guide](/blog/pool-deck-pavers-screen-enclosure-base/) explains how to plan the relationship between the enclosure support and the surrounding pavers.
+
+### Water connections beneath and beside the patio
+
+At the January patio, we replaced the gutter downspout elbow with an adaptor. Corrugated pipe ran beneath the new patio to a 4-inch pop-up emitter outside its edge.
+
+The February porcelain project used 50 linear feet of hidden deco drain with two outlets directed toward the grass through 90-degree elbows. Put the pipe route and outlet location into the construction scope before covering the ground. Our [patio guide for existing downspouts](/blog/patio-pavers-existing-downspouts/) addresses that part of the layout.
+
+### Paver selection and the laying pattern
+
+The January installation used Belgard Catalina Grana in Scandina grey, sand-set in an interlocking pattern. The July installation used Belgard Old Chicago concrete pavers in the homeowner's chosen pattern. CMHA lists 2 3/8-inch concrete units for pedestrian areas and driveways.
+
+Our February porcelain patio used 1/8-inch spacers over 1 inch of screeded bedding sand. On another Boynton Beach patio completed in November 2025, we sand-set Venice leathered marble over the existing compacted base in a four-piece French pattern. That work included areas inside and outside the screen enclosure. For material selection, our [travertine and porcelain pavers comparison](/blog/travertine-vs-porcelain-pavers-south-florida/) offers a separate discussion of those choices.
+
+### Edge restraint and joint finishing
+
+CMHA's [Edge Restraints for Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-003/) explains how restraints hold units together and prevent spreading under traffic. The January patio had a single soldier course border with hand-troweled concrete edge restraint, followed by mason sand joints.
+
+The July Old Chicago patio had cement-grouted joints and a light acid wash to remove grout haze. Our November 2025 marble patio used mason sand joints, with hand-troweled concrete restraint outside the enclosure. Specify the joint finish with the material and installation method; these completed patios used different combinations.
 
 ## Measure the lawn you would give up
 
-Stretch a tape from the back wall across the grass. Imagine marking 20 feet out, then measuring 40 along the proposed edge. That rectangle totals 800 square feet. Now pull a chair back from the imaginary dining table. Walk past it as though you were carrying a tray from the kitchen. Comfortable circulation takes room, and that extra strip can push your sketch beyond the original footprint.
+Mark the proposed patio on the ground and on your survey. A rectangle 20 feet deep and 40 feet wide is exactly 800 square feet. The city's published trigger is more than 800. A connecting strip or an added seating area belongs in the overall calculation, so include it before settling on the footprint.
 
-The [Engineering Division questions and answers](https://www.boynton-beach.org/321/Engineering) give two descriptions: a reduction in permeable land exceeding 800 square feet, and proposed concrete pavers exceeding that size. Ask the department how it will count your particular project, with the existing surfaces and all additions shown together. This matters when part of the job replaces an old slab and another part covers grass.
+The [Engineering Division questions and answers](https://www.boynton-beach.org/321/Engineering) give two descriptions: a reduction in permeable land exceeding 800 square feet, and proposed concrete pavers exceeding that size. Confirm how the department will count your particular proposal, showing existing surfaces and all additions together. That is especially relevant when one part replaces an old surface and another covers grass.
 
-Combining a patio expansion with [pool deck installation in Boynton Beach](/services/pool-decks/boynton-beach/) uses up open ground quickly. The dining terrace takes one stretch of turf; wider lounging space takes another. Put both on the drawing. Include the narrow connecting strip, too, rather than leaving it as an afterthought once the larger sections have been drawn.
+Give the dining area enough room for the way you intend to use it. Mark the chairs in their pulled-out positions and walk the route from the door. Adjust the drawing before the drainage calculation is settled. A modest-looking strip along the edge still adds to the proposed area.
+
+Keep a replacement area distinct from an expansion on the marked survey. The city can then see which surfaces already exist and which parts of the yard would change. Being at or below 800 square feet does not by itself settle the permit or drawing requirements for the whole project.
 
 ## Look beneath the joints
 
-Those narrow seams can be misleading. You look between the individual units and picture rain disappearing into the ground. Underneath, though, a conventional installation has bedding sand over a compacted aggregate base, with more sand in the joints. CMHA describes that construction in [Construction of Interlocking Concrete Pavements, PAV-TEC-002](https://www.cmha.org/resource/pav-tec-002/). It supports a stable walking surface; it is not a permeable stormwater system.
+Sand-filled joints are part of conventional concrete paver construction. CMHA describes spreading dry joint sand and compacting the pavers again until the joints are full. Boynton Beach's FAQ still classifies ordinary pavers as impervious, so visible seams should not be treated as a drainage exemption.
 
-A purpose-built permeable assembly works differently. Open joints contain stone, and a reservoir base beneath holds water. That difference makes the local classification of ordinary installations understandable. Ask Engineering Division whether the alternative you are considering will receive different treatment before buying it for that purpose. The product label alone gives you no municipal approval.
+For the municipal calculation, show the proposed assembly and its footprint. If you are considering a purpose-built permeable system, have Engineering Division confirm how it will be treated before basing the submission on that assumption.
 
-Still choosing between finishes? Our [pavers versus concrete comparison](/blog/pavers-vs-concrete-south-florida/) covers appearance, upkeep and future repairs. Look at the layers underneath as well as the view from the kitchen window.
+Still choosing the surface? Our [pavers versus concrete comparison](/blog/pavers-vs-concrete-south-florida/) covers that decision. Compare the installation scope beside the finish sample, including the supporting base and the connection to any surface you plan to retain.
 
 ## What changes in the submission
 
-Spread the certified survey on the kitchen table. With a pencil, trace the proposed terrace beside the house, then mark the poolside extension. Write the total square footage in the margin. The number matters: once the job removes more than 800 square feet of permeable land, a sketch on that sheet needs an engineered drainage plan alongside it.
+Start with a certified survey showing the complete proposed work. For minor renovations such as driveways or fences, the municipal FAQ allows the full scope to be shown on a certified survey. The drainage requirement above the published threshold remains a separate part of the submission: a professionally prepared drainage plan in accordance with the city's Engineering Design Handbook and Construction Standards.
 
-For minor renovations such as driveways or fences, the municipal FAQ allows the full scope to be shown on a certified survey. The separate requirement above the threshold brings in a licensed engineer and calculations. That is a real addition to the package, with professional services to arrange before submission.
+The [Engineering Standards Manual](https://www.boynton-beach.org/760/Engineering-Standards-Manual) provides the Engineering Design Handbook and Construction Standards referenced by the FAQ.
 
-The [Engineering Standards Manual](https://www.boynton-beach.org/760/Engineering-Standards-Manual) provides the Engineering Design Handbook and Construction Standards referenced by the FAQ. The Land Development Regulations point to Chapter 4, Article VIII, Section 3.G. These are the documents your designer uses to put the stormwater solution on paper.
+### At or below 800 square feet
 
-| Decision | At or below 800 sq. ft. of permeable land lost | More than 800 sq. ft. of permeable land lost |
-| --- | --- | --- |
-| Starting record | Certified survey showing the complete scope; confirm which drawings apply | Existing and proposed conditions supporting an engineered drainage plan |
-| Professional involvement | Ask whether the minor-renovation approach fits the intended changes | Involve a licensed engineer for the required design and calculations |
-| Budget discussion | Establish preparation, installation and applicable documentation | Include professional services and any specified stormwater improvements |
-| Calendar | Confirm the submission requirements before scheduling | Allow for technical preparation, municipal assessment and any revisions |
+Use the survey to show the complete scope and confirm which drawings apply to it. Establish whether the minor-renovation approach fits the intended work. Keep any drainage connections in the proposal even when the footprint stays below the stated threshold; the city's review of the actual project determines the required package.
 
-Keep the marked sheet beside the written scope. A border moved farther into the lawn changes the drawing as well as the amount of material to order. Carry that change through the paperwork before anyone starts digging.
+### More than 800 square feet
+
+Include the required professionally prepared drainage plan and drainage calculations. Arrange the professional services while the footprint is being developed, and carry the specified water-management work into the construction scope. If the patio edge moves later, update the drawing and the area calculation before construction.
 
 ## Watch a storm before choosing the final footprint
 
-After a downpour, stand at the back door. Look along the lawn's edge. A shallow silver ribbon may linger in a grassy depression while the higher ground looks dry. Photograph it. Follow that low strip with your eyes and show it to the designer before covering the grass.
+After a downpour, photograph the yard from the back door and from the proposed patio edge. Mark where water remains and where the downspouts discharge. Show those observations beside the survey so the drainage layout responds to the actual site.
 
-A linear channel at the boundary collects runoff. It also needs somewhere to send it. The adjoining swale, a shallow depression in the ground, has a job of its own. Covering it or changing nearby levels can alter the route rain takes through the yard. Have the engineer show how the new layout keeps that route open or provides another solution.
+Our January patio routed a downspout beneath the new surface to an emitter outside it. The February project included a hidden drain with two outlets toward the grass. Trace the route all the way to the proposed outlet, including the area beyond the patio where water would arrive.
 
-Next, look at the door threshold and existing steps. Check where the pool coping meets the proposed finish. These fixed edges give the installer levels to measure from. Compacted support, secure borders and carefully matched heights are part of making an outdoor room that stays comfortable to use.
+Keep an existing swale visible on the plan. Its low route through the yard needs to be considered when levels or the patio boundary change. Have the drainage design show how that route remains open or how the approved alternative handles the flow.
+
+Record the door threshold and the levels at existing steps. Where the work adjoins pool coping, include that height as well. Review those fixed points together with the proposed patio slope, so the connection to the house and the route toward the outlet are resolved in the same layout.
 
 ## Budget for the design before booking the gathering
 
-Get the work in writing. The quote should spell out preparation, supporting layers, edges and any specified channels or pipes. A material name and a total price leave too much to guess. If professional services are required, name who will commission them and show how the resulting drawings feed into the construction quote.
+Budget from a written scope that includes excavation and the supporting layers. Identify the edge restraint and joint finish. Where roof runoff needs a pipe or a channel drain is specified, include the outlet work too.
 
-The published allowance is 15 business days per review cycle. Per cycle. Preparing the paperwork takes time before that clock starts, and answering comments adds another task to the calendar. Tie deliveries to the actual approval status before inviting guests to an opening party.
+If professional drainage services are required, identify who will commission them and how the resulting details will enter the construction proposal. Keep that responsibility clear before ordering materials for a footprint that may still change.
 
-For a home in an HOA, official documentation granting permission for the work must be uploaded before city permit approval. Put that document in the package. For an existing-home renovation, the survey must be legible and to scale; the separate new-construction rule calls for one no more than six months old, prepared and sealed by a licensed surveyor.
+The published allowance is 15 business days per review cycle. Preparation happens before that review, and responses to comments need time in the project calendar. Schedule deliveries against the actual approval status and keep the gathering date separate from an assumed approval date.
 
-Contact us about [our patio pavers service](/services/patios/) with your survey and photographs after rain. We will walk through the layout with you, look at the wet spots and adjoining levels, and use that conversation to prepare a detailed proposal.
+For a home in an HOA, official documentation granting permission for the work must be uploaded before city permit approval. For an existing-home renovation, the survey must be legible and to scale. The separate new-construction rule calls for a survey no more than six months old, prepared and sealed by a licensed surveyor.
+
+Our [patio pavers service](/services/patios/) can start with your survey and photographs after rain. We will review the proposed layout and adjoining levels, then prepare an installation scope that includes the water-management details identified for the project.
 
 ## If the renovation also reaches the street
 
-Perhaps the backyard is part of a larger update. You can see [our work across Boynton Beach](/service-areas/boynton-beach/) when considering an entrance or connecting walkway as well. Bring the driveway into the discussion early. Its connection to the street comes with obligations of its own.
+Keep driveway requirements separate from the backyard patio work. In the public right-of-way, Boynton Beach calls pavers an unacceptable material but allows them through a hold harmless agreement, or HHA. The resident accepts responsibility for maintenance and reinstallation, including removal or replacement when city work requires it.
 
-The city calls pavers an unacceptable material in the public right-of-way, but allows them through a hold harmless agreement, or HHA. You take responsibility for maintenance and reinstallation. If municipal crews need to dig there, that includes removing the units when needed and replacing them after the public work. A handsome entrance comes with that continuing responsibility.
-
-For driveway replacement, keep the required 5-by-10-foot flare. The wider opening gives vehicles room to turn in and out. The apron is also yours to maintain. Draw that entrance before choosing its border treatment so the decorative edge follows the geometry needed for turning.
+For driveway replacement, maintain the required 5-by-10-foot flare. The city identifies that shape as space for vehicles to turn into and out of the driveway. The property owner also maintains the apron. Show that entrance separately if the same renovation includes both backyard work and a driveway change.
 
 ## Questions worth settling early
 
-### Does a 20-by-40-foot patio automatically need signed drawings?
+### Does a 20-by-40-foot patio automatically need a drainage plan?
 
-That rectangle is exactly 800 square feet. The published trigger is more than 800. It describes the loss of permeable land across the proposal, so an adjoining extension belongs in the same calculation.
+That rectangle is exactly 800 square feet; the published trigger is more than 800. Include adjoining additions in the calculation and confirm how the city applies its two descriptions of the threshold to your proposal.
 
 ### Will a permeable system remove the drainage requirement?
 
-A permeable label alone gives you no exemption. The open joints and reservoir base describe how the system handles rainfall; both belong in the proposed construction details.
+A permeable label alone gives you no exemption. Submit the proposed construction details for the city's determination instead of counting ordinary paver joints as a reduction in impervious area.
 
 ### Is HOA permission enough to begin?
 
-Association consent and municipal authorization serve separate purposes. Upload the HOA document and get the necessary approvals in place before the crew starts.
+HOA consent and municipal authorization serve separate purposes. Upload the required association document and obtain the necessary city approvals before starting the work.
 
 ### How should I use the 15-business-day allowance?
 
-Allow it for each review cycle. Leave room elsewhere in the schedule for preparation and responses to comments. Engineering Division's phone number is (561) 742-6000.
+Allow it for each review cycle, with separate time for preparation and responses to comments. Engineering Division's phone number is (561) 742-6000.
 
-For [Boynton Beach patio installation](/services/patios/boynton-beach/), compare proposals against the same drawing. Check what each includes beneath the finish, at the edges and along the route for runoff. You should be able to follow the job from the back door to the lawn.
-
-## Make the backyard work after rain
-
-Picture the finished terrace with chairs pulled out and a clear route to the pool. Then picture it after a storm. Both belong in the design. Contact Pavers of Palm Beach about your Boynton Beach backyard. We will walk through your goals, discuss materials and put the next steps into a written scope, with lasting use and your investment in the home in mind.
+For [Boynton Beach patio installation](/services/patios/boynton-beach/), send your survey with the proposed footprint and photographs of the existing yard. We will review the layout and water connections with you, then describe the installation work in a written proposal you can use alongside the required design documents.
