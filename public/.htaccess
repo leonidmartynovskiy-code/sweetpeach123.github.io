@@ -8,8 +8,10 @@ RewriteEngine On
 # One public host (2026-12-08, Vasily technical): 301 www and plain http to
 # https://paversofpalmbeach.com, keeping path and query. Canonical tags already
 # point there. ACME/AutoSSL validation under /.well-known is left untouched.
+# 2026-12-22: widened from www only to ANY other host, so alias
+# subdomains of the hosting account (and their www) also 301 to the apex.
 RewriteCond %{REQUEST_URI} !^/\.well-known/
-RewriteCond %{HTTP_HOST} ^www\.paversofpalmbeach\.com$ [NC]
+RewriteCond %{HTTP_HOST} !^paversofpalmbeach\.com$ [NC]
 RewriteRule ^ https://paversofpalmbeach.com%{REQUEST_URI} [R=301,L]
 RewriteCond %{REQUEST_URI} !^/\.well-known/
 RewriteCond %{HTTPS} !=on
