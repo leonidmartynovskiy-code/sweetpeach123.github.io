@@ -1,86 +1,108 @@
 ---
-title: "Boynton Beach Driveway Pavers: Keep the 5-by-10-Foot Flare"
-seoTitle: "Boynton Beach Driveway Flare: Pavers, Borders & Scope"
-description: "Replacing a Boynton Beach driveway with pavers? Plan the 5-by-10-foot flare, borders, edge support and total scope before comparing estimates."
+title: "Boynton Beach Driveway Pavers: Remodel with the 5-by-10-Foot Flare"
+seoTitle: "Boynton Beach Driveway Remodel: Pavers and the Flare"
+description: "Remodeling an existing driveway in Boynton Beach? Review removal, base reuse, widening and edge support while keeping the required 5-by-10-foot flare."
 slug: "driveway-flare-boynton-beach"
 pubDate: 2026-09-24
+updatedDate: 2026-12-23
 heroImage: "/images/driveway-flare-boynton-beach.jpg"
 draft: false
 ---
 
-A driveway replacement with pavers in the City of Boynton Beach must retain the required 5-by-10-foot flare. That widened entrance accommodates the vehicle's turning radius when entering or leaving. Use the approved site layout to locate the actual dimensions on your property. Include the flare in the replacement scope, material layout and edge-support discussion from the start. The property owner also remains responsible for maintaining a damaged driveway apron, so the street connection deserves the same care as the driveway farther inside the property.
+Remodeling a Boynton Beach driveway with pavers means removing the old surface and checking or rebuilding the compacted base. CMHA recommends at least 6 inches of base for residential interlocking concrete driveways on well-drained soils. Decide on widening while the area is open, then install the new pavers with edge restraint. At the street, retain the required 5-by-10-foot flare and include the right-of-way permit for work there. The flare accommodates the vehicle's turning radius when entering or leaving.
 
-Planning [driveway pavers installation in Boynton Beach](/services/driveways/boynton-beach/) means reviewing the complete entrance. A useful proposal identifies the work at the street, the edges exposed to turning vehicles and the border treatment along the approved outline.
+Our [driveway pavers installation in Boynton Beach](/services/driveways/boynton-beach/) starts with a review of the replacement boundary and street connection.
+
+## Remodeling an existing Boynton Beach driveway
+
+### Remove the old surface and decide about the base
+
+In one of our Boynton Beach driveway remodels, completed in June 2026, we removed existing concrete pavers down to the rock bed and reused the existing rock base. Reusing a base is a site decision made after removal exposes it. The written scope should distinguish the area where the base stays from any area requiring excavation or new supporting material.
+
+CMHA's [Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/) recommends a base at least 6 inches thick for residential driveways on well-drained soils. That measurement refers to the compacted base. The guide also says bedding sand must not compensate for an uneven base caused by inconsistent compaction or improper grading. Correct the base before placing the bedding layer.
+
+If the old driveway is poured concrete, assess the slab and its base after removal. Record the base decision before proceeding with the new surface, including the preparation required in areas that will be widened.
+
+### Widen while the area is open
+
+On the same remodel, we widened the driveway from 10 feet to 12 feet and the walkway from about 2 1/2 feet to 4 feet to suit the larger porcelain format. We excavated soil and aggregate where the footprint expanded. The existing rock base remained in place in the original area.
+
+Include any proposed widening on the layout being reviewed for the project. Where the front walk changes too, [walkway pavers installation in Boynton Beach](/services/walkways/boynton-beach/) belongs in the same scope. Show the original and proposed edges so the new excavation is identifiable separately from the surface replacement.
+
+### Set the large-format porcelain and finish the joints
+
+The homeowner supplied 16x32-inch porcelain pavers and chose the pattern for that remodel. We supplied bedding sand and used 1/8-inch spacers for consistent joints and to prevent edge chipping. All open edge borders were mortar-set directly to the rock bed. We brushed polymeric sand into the joints and activated it.
+
+For your own selection, record the exact porcelain product and proposed installation method together. Our [porcelain driveway product check](/blog/porcelain-driveway-pavers-product-check/) helps organize that review before the material is ordered. Put the edge construction and joint treatment in the same written specification.
+
+### Support the edges where cars turn
+
+CMHA's [Edge Restraints for Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-003/) explains that restraints hold units together and resist spreading under horizontal traffic forces. Its troweled reinforced concrete edge detail is for pedestrian and light residential driveway loads in areas without freezing. Accelerating, braking and turning vehicles may exceed that restraint's capacity.
+
+At the flare, identify the restraint along the turning path and at the street connection. On that porcelain job the open borders were mortar-set to the rock bed. For a new project, select the edge detail alongside the material and expected vehicle movements.
+
+### Include permit coordination
+
+That remodel included permit runner coordination of applications and follow-ups with the building department. For your proposal, define who handles submission and responses during review. Any work in the city's right of way requires a right-of-way permit; include the street entrance in the submitted layout.
 
 ## Why the opening widens toward the street
 
-Picture easing an SUV into the driveway. Your hand is still turning the steering wheel as the tires pass the grass. The flare provides room for the transition between street travel and the driveway. The city's [Engineering Division FAQ](https://www.boynton-beach.org/321/Engineering) expressly retains the flare requirement when a homeowner replaces the driveway with pavers.
+The city's [Engineering Division FAQ](https://www.boynton-beach.org/321/Engineering) expressly requires a replacement paver driveway to maintain the 5-by-10-foot flare. The purpose is to accommodate a vehicle's turn radius at the entrance. Keep that widened area in the removal and replacement boundary, including the border and its supporting construction.
 
-Before choosing a border, look at the entrance from both directions of travel. Notice where you begin turning, where a tire approaches the edge and whether the way you normally park affects the approach. Those observations give the installer something concrete to discuss alongside the approved layout. They can also help you describe an awkward turn more clearly than a photograph taken from the garage.
+Look at the entrance from both directions of travel. Observe where you begin turning and where a tire approaches the edge. Note any apron damage on the site photos used for the project discussion. The property owner remains responsible for maintaining a damaged driveway apron, so existing damage belongs in the initial review.
 
-The actual shape belongs on the site drawing. Have the installer identify how the specified flare dimensions apply to the approved entrance, including its connection to the street. A marked layout gives everyone the same outline to follow when comparing materials, planning cuts and deciding where the finished border will sit.
+The actual flare dimensions and their position belong on the approved site layout. Keep driveway widening farther inside the property identifiable separately from the street opening. The 10-to-12-foot widening on our remodel changed the driveway itself, while the city's 5-by-10-foot flare sets the shape of the entrance.
 
-## Estimate the whole entrance
+Review a marked outline before selecting cuts at the transition. Follow the proposed border from the straight driveway into the flare and out to the street. Where the border direction changes, have the proposed layout show how the selected pavers will fit within that outline. Use the same drawing for the material discussion and the measured scope.
 
-The flare belongs in the measured scope from the first estimate. The driveway's straight section, its widened street opening and any connected walking surface should each be identifiable. This makes it easier to compare proposals that use different descriptions for the apron or entrance.
+## Estimate the whole replacement
 
-Start with the physical limits of removal and replacement. Where will the old surface come out? Where will the new pavers meet the existing street surface? Which lawn margins will be disturbed and restored? These are scope questions with practical consequences for the finished property. A line on the drawing and a matching description in the proposal make the intended work easier to review.
+The measured work should identify the driveway's main area and widened street opening, with any connected walking surface described separately. For an existing driveway, the proposal also needs a removal boundary and a clear account of the base work. Record which areas are to be reused after exposure and where excavation is included for expansion.
 
-For the flare, a useful estimate identifies:
+Compare the new footprint with the existing one on the survey. Mark where the pavers meet the street and which lawn margins will be disturbed. Include restoration of those margins in the description of the work. A proposal for the original footprint and one that adds width cover different construction, even if they name the same pavers.
 
-- The measured surface receiving new pavers, including the widened entrance.
-- The proposed border material, its route and the cuts needed where the outline changes.
-- The edge restraint and supporting construction proposed for vehicle use.
-- The work at adjoining surfaces and the restoration of affected lawn or planting margins.
+The [driveway pavers installation overview](/services/driveways/) provides context for assembling the full replacement scope. Keep the chosen material beside the base and edge details as you compare proposals. For a porcelain option, list the spacer width and joint treatment as well as the base and edge work.
 
-The [driveway pavers installation overview](/services/driveways/) provides context for planning the full replacement. Keep the entrance details beside the main driveway scope as you review material choices. A decorative upgrade can then be evaluated alongside the construction that supports it.
+For a review of [driveway pavers installation in Boynton Beach](/services/driveways/boynton-beach/), bring your survey and photographs of the entrance to Pavers of Palm Beach. We will review the replacement boundary and any proposed widening, then identify the material and edge decisions needed for a written proposal.
 
-When two proposals differ in price, compare their drawings and written inclusions first. One may cover a different replacement boundary, border treatment or amount of restoration. Resolving those differences gives you a clearer basis for deciding what the quoted work includes.
+## Separate the visible border from its support
 
-## Separate the border from the edge restraint
+The border is the row of pavers visible along the driveway outline. The restraint is the construction holding the pavers together against sideways movement. A darker border is an appearance choice; the scope still needs to show the support beneath or beside that row.
 
-The border is the row of pavers you see along the outline. The restraint is the construction that holds the pavers together against sideways movement. Choosing a contrasting border color settles an appearance question; the installation detail still needs to identify how that outer row is supported.
+Follow the restraint detail around the flare on the drawing, including the street connection. Turning movements are relevant to the capacity concern in CMHA's edge-restraint guidance. A proposal describing a concrete edge should identify the actual construction and its intended loading so it can be reviewed for the entrance.
 
-CMHA's [Edge Restraints for Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-003/) calls for restraint around the perimeter and at changes in surface material. It explains that restraint maintains interlock by holding the units together against horizontal traffic forces. At the flare, turning vehicles make that function directly relevant to the proposed construction.
-
-Flat landscape edging is insufficient for this job, and accelerating, braking or turning vehicles can exceed the capacity of the troweled reinforced concrete restraint CMHA describes for pedestrian and light residential use. CMHA also describes concrete curbs and other restraint systems. The installer should identify the proposed system and explain its suitability for the vehicle movements at this entrance.
-
-Follow the edge detail around the entire flare on the drawing, including the transition to the street. The proposal should connect the visible border with its underlying support. This gives you a construction detail to review before the outer row disappears against a neatly restored strip of grass.
+On our Boynton Beach porcelain job, the open borders were mortar-set directly on the rock bed. In a new estimate, similarly precise wording lets you locate the edge work on the plan and distinguish it from the field installation. Keep that description with the final material selection so the visible border and its support can be reviewed together.
 
 ## Choose a border with the turn in view
 
-A border can quietly frame the driveway or give the widened entrance a stronger outline. Compare samples in daylight, with the main pavers beside them. Walk back toward the street to judge the combination from the distance at which you will usually see it.
+A same-color border is worth comparing if you want the main field and entrance to read as one surface. Place the border sample against the field sample and review the joint direction where the driveway widens. The layout should show how that direction changes at the flare.
 
-| Border approach | Appearance at the flare | Detail to review |
-| --- | --- | --- |
-| Same color as the main pavers | Keeps the entrance visually continuous | How the border direction and joints define the changing outline |
-| A darker contrasting border | Draws a stronger line around the entrance | How the contrast looks where the driveway opens toward the street |
-| A border coordinated with the front walk | Connects the two surfaces through a shared color | Where the walking route joins the driveway and how each edge is supported |
+A darker border gives you another option to assess at the street. View the samples in daylight from the approach to the driveway, as well as close up. Compare the contrast at the widened opening before choosing it for the whole perimeter. Include a proposed corner or change of direction in the sample arrangement.
 
-For each option, review the proposed cuts where the straight driveway opens into the flare. The border should follow the approved footprint, with its layout resolved before installation. A sample arrangement of the selected pavers can help you judge the color relationship and joint pattern at that change in direction.
+Where the front walk joins the driveway, a border coordinated with the walk can be considered on the same drawing. Trace the walking route from the parked car to the door and identify exactly where the replacement work stops. On our remodel, the driveway and the walkway were widened, and each original width was recorded separately.
 
-If the front walk meets the driveway, [walkway pavers installation in Boynton Beach](/services/walkways/boynton-beach/) belongs in the same design conversation. Trace the route from the car to the door, especially where someone carrying groceries steps off the driveway. Coordinating that connection lets you choose a consistent appearance while identifying the separate surfaces included in the work.
+For every border option, keep the cuts within the approved footprint. Resolve how the chosen units follow the flare before installation. Record the selected color and border route on the material layout, alongside the corresponding edge detail.
 
 ## Consider the pattern where vehicles turn
 
-Herringbone can carry the same pattern through the straight driveway and its widened entrance. In [Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/), CMHA recommends herringbone patterns for street applications because they resist creep from starting, braking and turning tires.
+In its construction guide, CMHA recommends herringbone patterns for street applications because they resist creep from starting, braking and turning tires. That recommendation concerns street construction; the pattern for this residential driveway remains a project design choice. Review it alongside the selected pavers, base and restraint system.
 
-That recommendation concerns street construction; the pattern for this residential driveway remains a project design choice. Review it alongside the selected pavers, base and restraint system. With a warm ivory and soft coral blend, a quieter border can keep the main pattern visible through the opening. A contrasting border puts more visual emphasis on the perimeter. The choice is easier when the sample includes both.
+For a herringbone option, compare how the pattern continues from the straight driveway into the widened entrance. For a large rectangular format, review the proposed orientation and cuts at the same change in outline. The homeowner chose the pattern on our porcelain remodel; a new layout should record your own selection before installation.
 
-To develop the scope for [driveway pavers installation in Boynton Beach](/services/driveways/boynton-beach/), bring the survey, entrance photographs and your preferred border option to a project discussion with Pavers of Palm Beach. Request a review of the flare, vehicle approach and proposed restraint. The discussion can then identify the work and layout decisions needed for a complete proposal.
+Use the proposed border in that review so the field and perimeter can be judged together. Take the sample arrangement back to the driveway entrance and compare it against the approved flare outline. Keep the accepted pattern with the product specification in the final scope.
 
 ## Put the layout and city requirements together
 
-For minor driveway renovations, the city FAQ allows the proposed work to be fully displayed on a certified survey. Additional submissions depend on the project's scope. Have Engineering identify the requirements that apply to your property and proposed changes, with the flare shown as part of the entrance.
+For minor driveway renovations, the city FAQ allows the proposed work to be fully displayed on a certified survey. Additional submissions depend on the project's scope. Have Engineering identify the requirements for your proposed changes, with any widening and the required flare included in the layout.
 
-Any work in the city's right of way requires a right-of-way permit. The FAQ also explains the hold harmless agreement for pavers there: residents accept responsibility for maintenance and reinstallation, including removal or replacement associated with city work. Keep that responsibility in mind when selecting the material and defining the portion of the project at the street.
+Any work in the city's right of way requires a right-of-way permit. The FAQ also explains the hold harmless agreement for pavers there: residents accept responsibility for maintenance and reinstallation, including removal or replacement associated with city work. Identify the portion of your driveway within the right of way on the project drawing and keep that responsibility with the project records.
 
-Drainage belongs in the project review too. The separate guide to [patio pavers and drainage requirements](/blog/patio-pavers-boynton-beach/) explains the city's area-related triggers. Include the driveway's full proposed scope when discussing which requirements apply.
+Drainage belongs in the review of the proposed footprint. The separate guide to [patio pavers and Boynton Beach drainage requirements](/blog/patio-pavers-boynton-beach/) explains the city's area-related triggers. Include the driveway's full proposed scope when discussing which requirements apply. Showing minor renovation work on a survey still leaves the project's drainage requirements to be addressed.
 
 ## Review the entrance before agreeing to the work
 
-Lay the proposal beside the site drawing and trace the replacement boundary with your finger. Follow it from the main driveway, around the flare and across the street connection. Each change in material or construction should have a corresponding description in the scope.
+Lay the proposal beside the site drawing and trace the replacement boundary. Follow it through the main driveway and around the flare to the street connection. Match any widened area to its excavation description. Locate the base work beneath the proposed material, then compare the border route with the edge-support detail.
 
-Then compare the selected border with the restraint detail. You should be able to identify both what the finished edge will look like and how it will be held in place. Keep the approved layout, material selection and final scope together for later reference, particularly because apron maintenance stays with the owner.
+Keep the approved layout and material selection with the final written scope. Include the right-of-way responsibilities and the division of permit coordination work. Those records should identify the street portion clearly because apron maintenance remains the owner's responsibility.
 
-For your Boynton Beach driveway, [contact Pavers of Palm Beach](/contact/) with the survey and photos taken toward the street and back toward the house. Include any apron damage or difficulty entering that you want reviewed. The first discussion can focus on the replacement boundary, border choices and edge support needed for the proposal.
+For your Boynton Beach driveway remodel, [contact Pavers of Palm Beach](/contact/) with the survey and photos taken toward the street and back toward the house. Include any apron damage or difficulty entering that you want reviewed. We will use that information to define the replacement boundary and discuss the proposed construction before preparing the work scope.
