@@ -4,101 +4,111 @@ seoTitle: "Palm Beach Gardens Paver Cleaning: Repair or Wash First?"
 description: "Decide whether your Palm Beach Gardens pavers need cleaning or localized repair, then compare the cleaning, re-sanding and sealing work in a written proposal."
 slug: "paver-cleaning-repair-palm-beach-gardens"
 pubDate: "2026-10-01T08:30:00-04:00"
-updatedDate: 2026-11-10
+updatedDate: 2026-12-25
 heroImage: "/images/paver-cleaning-repair-palm-beach-gardens.jpg"
 draft: false
 ---
 
-Resolve necessary repairs before the final whole-driveway cleaning, re-sanding, and sealing. Rocking pavers, a settled corner, or recurring puddles deserve assessment before you approve that visit. If your concern is surface dirt on otherwise steady pavers, cleaning may be the main job. A small cleaning trial can come earlier to help the contractor evaluate a stain and decide whether an affected paver needs replacement.
-
-For homeowners comparing [paver cleaning and sealing in Palm Beach Gardens](/services/clean-seal/palm-beach-gardens/), the useful question is which problems the proposed visit will actually address. Separate appearance concerns from movement and water problems before comparing prices.
+Complete necessary repairs before the final whole-surface cleaning, re-sanding and sealing. Shifted pavers need to be lifted and reset where repair is required; dirt on an otherwise steady surface may need cleaning alone. A small cleaning trial can come earlier to evaluate a stain before deciding whether to replace an affected paver. For [paver cleaning and sealing in Palm Beach Gardens](/services/clean-seal/palm-beach-gardens/), start by identifying the repair locations and the area to be washed. One of our November driveway jobs followed that sequence, with repairs along one side before the full driveway treatment.
 
 *Hero image: AI-generated illustration of worn concrete pavers with uneven joints and a shallow settled corner. It does not show a completed project.*
 
 ## Start with what you can see
 
-Walk the driveway and record what bothers you in plain language. A patch that looks darker, a joint that looks empty, and a paver that moves underfoot are different observations. None, by itself, tells you what is happening underneath.
+Walk the driveway and record the specific areas that concern you. Mark movement separately from surface discoloration so the estimate can assign work to each location.
 
 <table style="display:table; table-layout:fixed; white-space:normal; width:100%">
-<thead><tr><th>What you notice</th><th>What to discuss during the visit</th></tr></thead>
+<thead><tr><th>What you notice</th><th>Next step before treatment</th></tr></thead>
 <tbody>
-<tr><td>A stain or a dull patch</td><td>What can a small cleaning trial tell us about the likely result?</td></tr>
-<tr><td>Loose or missing joint sand</td><td>Which joints need attention, and is that work included throughout the measured area?</td></tr>
-<tr><td>A rocking paver or settled corner</td><td>Does this spot need a localized repair before the final surface treatment?</td></tr>
-<tr><td>Puddles after rain</td><td>Is there a separate drainage concern that the cleaning quote leaves unresolved?</td></tr>
+<tr><td>A stain or a dull patch</td><td>Use a small cleaning trial to evaluate treatment and possible color change.</td></tr>
+<tr><td>Loose or missing joint sand</td><td>Identify the joints needing attention and include the proposed refill material in the scope.</td></tr>
+<tr><td>A rocking paver or settled corner</td><td>Mark the area for repair assessment before the final surface treatment.</td></tr>
+<tr><td>Puddles after rain</td><td>Trace the water route and separate drainage work from the cleaning scope.</td></tr>
 </tbody>
 </table>
 
-Photograph the same area when it is dry and after natural rain, if you have the opportunity. Include a wider view so the contractor can locate the spot. Note whether it is new, recurring, or previously repaired. There is no need to create a puddle with a hose to prepare for a consultation.
+Photograph a recurring puddle after natural rain and include a wider view that locates it on the driveway. Note any previous repair at the same spot. Keep an old invoice or a photo of the previous sealer label with those pictures if you have one.
 
-Gather any old invoice, sealer name, product label photo, or record of previous work. If the product is unknown, say so. Describe a white film as a white film; its color alone is not enough to name the cause or choose a treatment.
+For a white film, establish whether efflorescence removal is the intended treatment before selecting a cleaner. Review a trial on the actual surface, including its color after cleaning, before approving treatment over the whole area.
+
+## Three recent paver cleaning jobs near Palm Beach Gardens
+
+### Repairing a driveway before washing and sealing
+
+In one of our Palm Beach Gardens jobs, completed in November 2026, we first lifted shifted pavers along the left side of the driveway. We graded and compacted the lifted area, then relaid the existing pavers over a compacted sand bed. The work included replacing the hand-troweled concrete edge restraint as needed and filling the repaired joints with mason sand.
+
+We then pressure cleaned approximately 1,040 square feet of driveway, re-sanded the joints with mason sand and applied a semi-gloss water based sealer over the whole area. The proposal was based on reusing the existing pavers. The repair was finished before the wash started.
+
+For a driveway with a similar shifted edge, include resetting and any restraint replacement in the written scope before approving the final wash. Identify the pavers intended for reuse and the limits of the repair area.
+
+### Pressure cleaning with joint replenishment
+
+Another project we completed in Palm Beach Gardens in February 2026 covered about 1,000 square feet. We pressure cleaned the surface to remove dirt and buildup, refilled the joints with mason sand and applied a natural stone water based sealer over the whole area.
+
+That proposal stated that it was based on a limited visual inspection and that unforeseen conditions could change the scope. For a maintenance estimate, record how any additional work will be described and approved if it becomes apparent during cleaning. Keep the agreed area and treatment on the same proposal.
+
+### Acid washing for efflorescence and surface stains
+
+In North Palm Beach, a project we completed in March 2026 covered about 1,050 square feet. We used an acid wash to remove dirt, efflorescence and surface stains. Once the area was cleaned and fully dried, fine sand was swept into the joints.
+
+For concrete pavers, CMHA's [Cleaning, Sealing and Joint Sand Stabilization of Interlocking Concrete Pavement](https://www.cmha.org/resource/pav-tec-005/) identifies accumulated dirt and efflorescence removal as cleaning objectives. It explains that many cleaners for this work combine detergent and acid. Strong acids change paver color slightly, and acidic products can harm vegetation and grass.
+
+Before an acid treatment, plan for the color change and protect the plants. Pick a cleaner for the actual material, follow its instructions and look at a small trial first. Our guide to [efflorescence on pavers](/blog/efflorescence-on-pavers-south-florida/) covers the white-deposit question in more detail.
+
+To plan the work on your property, request an on-site estimate through our [paver cleaning and sealing service](/services/clean-seal/). Point out the repair areas and any white film so the proposal can distinguish surface treatment from resetting work.
 
 ## Agree on repairs before the final treatment
 
-CMHA's [Cleaning, Sealing and Joint Sand Stabilization of Interlocking Concrete Pavement](https://www.cmha.org/resource/pav-tec-005/) recommends inspecting for cracked or broken units, treating specific stains before overall cleaning, and trying products in a small area according to their instructions. It also calls for protecting nearby vegetation and considering where cleaning fluids will drain, including low spots.
+The CMHA guide recommends inspecting for cracked or broken units and replacing them. It also places treatment of specific stains before overall cleaning and calls for small product trials according to the cleaning instructions. Use that inspection to identify replacements and any stain treatment before the full-area visit.
 
-For your estimate, that means agreeing on what the contractor needs to inspect before approving the full visit. If a corner needs attention, have that area identified on a photo or sketch. The proposal should distinguish resetting existing pavers from supplying replacements and explain what happens if lifting them reveals additional work.
+Mark repairs on a photo or sketch. The proposal should state which existing pavers will be reset and where replacement units are included. For a shifted perimeter like our November driveway job, record whether the edge restraint is also being replaced.
 
-A small repair deserves its own estimate. It does not automatically justify replacing the driveway. A clean-and-seal price also needs to make clear whether uneven areas will be corrected. When replacement is recommended, the explanation should identify what makes a limited repair unsuitable for your property.
-
-If the cleaning is part of getting ready to sell, our guide to [paver cleaning before listing your home](/blog/paver-cleaning-before-listing-home/) covers scheduling the work around photography and showings.
+Keep the repair area distinct from the measured cleaning area. A repair along one side can be followed by maintenance of the entire driveway, as it was on that job. The written scope should make both areas identifiable and explain how additional work uncovered during lifting will be approved.
 
 ## Keep drainage on the agenda
 
-Palm Beach Gardens' [Community Services](https://www.pbgfl.gov/224/Community-Services) page lists stormwater systems among Public Works responsibilities and says its Streets and Stormwater unit maintains swales and canals. That is useful local context for asking where wash water will go. The page does not establish a discharge rule for your job or identify who maintains your property's drainage.
+Palm Beach Gardens' [Community Services](https://www.pbgfl.gov/224/Community-Services) page lists stormwater systems among Public Works responsibilities and says its Streets and Stormwater unit maintains swales and canals. During the site visit, trace the proposed wash-water route and identify any nearby swale or drain that needs consideration.
 
-The [driveway and drainage planning guide](/portfolio/concrete-paver-and-drain/) separates surface maintenance from drainage construction in a proposed scope. It is not a completed project record. Washing a surface cannot substitute for installing drainage.
+CMHA calls for protecting vegetation and anticipating where cleaning fluids will drain. It warns that cleaners or sediment collecting in low spots may stain pavers. Include those low spots in the cleaning plan, together with protection for nearby grass and plants.
 
-If puddles are part of your concern, the consultation should distinguish cleaning from any investigation or correction of water flow. Discussing [driveway pavers installation in Palm Beach Gardens](/services/driveways/palm-beach-gardens/) becomes useful when the assessment points to broader driveway work. Keep that proposal separate enough to understand why it was recommended and how it differs from maintaining the existing surface.
+Recurring puddles need a separate assessment of water flow. Have the proposal identify any regrading or drainage construction alongside the cleaning area. If broader replacement is recommended, our [driveway pavers installation service in Palm Beach Gardens](/services/driveways/palm-beach-gardens/) covers that next conversation. Request a description of the proposed replacement area and why the recommended work extends beyond the localized repairs.
 
-To compare maintenance options, request an on-site consultation through our [paver cleaning, re-sanding, and sealing service](/services/clean-seal/). We can walk the areas you have flagged, measure the surface, and prepare a written proposal. Bring your photos and previous product information so the discussion covers both the finish you want and any repair questions that need an answer.
+## Choose the work needed after cleaning
 
-## Choose cleaning, joint replenishment, or sealing
+Cleaning can be the complete visit when dirt removal meets the goal and the inspected joints need no refill. Sealing is an optional additional treatment. Review the cleaned surface before deciding whether further work is needed on a remaining stain.
 
-Choose provisionally at the assessment, then confirm the next step after cleaning. A cleaner surface can reveal joint gaps or marks that were less visible beforehand.
+Where joints need replenishment, include the refill material and the area receiving it. Our November and February jobs used mason sand; the March acid-wash job specified fine sand after the surface was fully dry. Your proposal should identify its own joint material. The guide to [joint sand before sealing](/blog/paver-joint-sand-before-sealing/) explains that stage of the work.
 
-- **Cleaning only:** Choose this when dirt removal meets your goal, the pavers are steady, and the contractor confirms the joints need no replenishment after washing. Sealing is optional.
-- **Cleaning plus joint replenishment:** Choose this when joints need suitable replacement sand. Recheck after washing, which can dislodge sand. Repeated sand loss, movement, or settlement calls for assessment before treating a refill as the solution.
-- **Adding sealing:** Consider it for the selected product's stain resistance or finish, after cleaning and necessary joint work. Confirm compatibility with the pavers and any existing coating. Sealer does not replace missing sand or correct movement.
+If sealing is included, choose the intended finish and confirm compatibility with the pavers and any previous coating. Keep repairs in their own scope: sealing does not reset a shifted unit or replace missing joint sand. CMHA treats joint sand stabilizers and sealers as distinct products whose functions can overlap, so the proposal should describe the function of each proposed treatment.
 
-For concrete pavers, this homeowner checklist applies the CMHA guidance cited above to the post-cleaning visit. Complete it before authorizing full-area sealing:
+## Check the surface before sealing
 
-1. **Accept the cleaning result.** Compare the dry surface with the cleaning trial and revisit the original stains. Agree whether further treatment is needed before sealing. If a mark or white film is unexplained, pause for assessment; appearance alone does not identify its cause, and sealing is not a stain-removal step.
-2. **Review the joints and repairs.** Have the contractor confirm any required replenishment is complete. Point out visible gaps, loose surface sand, or pavers that still rock. Resolve those items before proceeding.
-3. **Confirm readiness beyond appearance.** Ask the contractor to check surface and joint moisture, required product curing, and the weather window against the manufacturer's instructions. Looking dry alone does not establish readiness.
-4. **Approve the sample.** Review the proposed sealer's color and sheen, compatibility, and wet-surface performance information. If the sample is unacceptable or compatibility remains unresolved, defer sealing and reconsider the product or stop after cleaning and necessary joint work.
+For concrete pavers, apply the CMHA guidance to the cleaned area before authorizing full-surface sealing:
 
-If any checkpoint fails, agree on the correction and repeat that check before approving sealing.
+1. Review the dry cleaning result against the trial. Revisit the original stains and resolve any remaining white film that needs treatment before sealing.
+2. Check the completed repairs and joints. Identify remaining movement or visible gaps and finish the necessary joint work before proceeding.
+3. Confirm surface and joint moisture requirements, along with the product's curing and weather instructions. Use those requirements to determine readiness for application.
+4. Approve the sample's color and sheen. Review compatibility and the product's wet-surface performance information before accepting the proposed finish.
+
+If an earlier coating remains, settle the preparation needed for that coating before approving a new application. Our guide to [resealing pavers over old sealer](/blog/reseal-pavers-over-old-sealer/) addresses that decision. Keep any agreed coating removal separate in the proposal so its extent is clear.
 
 ## Make the written scope specific
 
-A price for cleaning can cover very different work from a price for cleaning, re-sanding, and sealing. The useful comparison starts with the same measured area and a clear description of each task.
+Compare estimates on the same measured area. The November job combined a localized reset with full-driveway treatment; a proposal for washing alone would cover a different scope. Confirm these points in writing:
 
-The proposal should make these points easy to find:
+- Area included: mark the driveway boundaries and any adjoining walk included in the visit, with excluded portions identified.
+- Stain treatment: identify the affected areas, the proposed cleaning method and the trial to be reviewed before full-area treatment.
+- Repairs: show where pavers will be reused or replaced and how additional work will be approved.
+- Joint work: name the refill material, the preparation included and the joints covered by the scope.
+- Sealing: record the selected product and intended finish, with preparation for an existing coating described separately.
+- Separate work: identify drainage construction or other work outside the maintenance visit so the repair and cleaning boundaries remain clear.
 
-- **Area included:** The driveway boundaries, borders, and any adjoining walk, with excluded portions marked so the crew and homeowner share the same plan.
-- **Stain treatment:** The spots being evaluated, whether treatment is included, and what the cleaning trial suggests may remain visible.
-- **Repairs:** The locations, whether existing pavers will be reused, and how any additional work will be priced and approved before it proceeds.
-- **Joint work:** The areas to be re-sanded, the proposed joint material, and whether the price includes preparing those joints.
-- **Sealing:** The product and intended finish, along with any preparation proposed for the existing surface treatment.
-- **Exclusions:** Drainage construction, replacement units, or removal of an old coating listed separately when they are outside the quoted work.
+Use the same marked locations when reviewing the completed work. Compare the repaired areas with the agreed scope, then review the treated surface and any outstanding items before arranging further treatment.
 
-CMHA treats joint sand stabilizers and sealers as distinct products whose functions can overlap.
+## Plan access and the return to use
 
-This detail gives you a way to compare estimates without guessing what a short service label includes. It also leaves a record you can use at the final walkthrough: the agreed repair locations, treated area, finish, and any remaining items should all be identifiable.
+CMHA advises turning off automatic sprinkler systems during cleaning, sealing and drying. Arrange who will manage that setting and follow the selected products' instructions for returning the surface to use.
 
-## What a maintenance project includes
+Include vehicle access in the work plan. Identify who will move parked cars and furniture, and agree on access to the house while the surface is being treated. For a gated property, confirm crew access and scheduling requirements with the community contact before the visit.
 
-Distinguish cleaning, joint replenishment and any proposed sealing from replacement or drainage work. A finished maintenance photograph does not establish which repairs your driveway needs. Your written scope should follow the condition of your property.
-
-## Set expectations for the finish and access
-
-Evaluate a small sample for color, sheen, and remaining marks before approving the finish. Discuss how proposed replacement pavers will look alongside the existing ones.
-
-CMHA advises turning off automatic sprinklers during cleaning, sealing, and drying.
-
-Arrange who will manage that setting. Share your planned use date, and have the contractor explain the selected products' requirements for keeping cars and pets off the surface and returning it to use. Treat the date as a scheduling need, not a promised cure time.
-
-For a gated property, check access and scheduling needs with your community contact. The proposal should also identify who moves vehicles and furniture, how access to the house will work, and who confirms that the driveway is ready for use.
-
-For [paver cleaning and sealing in Palm Beach Gardens](/services/clean-seal/palm-beach-gardens/), request a consultation before committing to a treatment package. We will review your concerns on site, measure the proposed work area, and provide a written proposal. Use that visit to settle which repairs come first, what the maintenance visit includes, and which items need separate attention so you can approve the work with a clear understanding of the scope.
+Request an on-site consultation for [paver cleaning and sealing in Palm Beach Gardens](/services/clean-seal/palm-beach-gardens/). We can review the areas you have flagged and measure the proposed work for a written estimate. Include any previous product information so the scope addresses the existing coating along with the repairs that need to come first.
