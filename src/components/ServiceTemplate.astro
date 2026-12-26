@@ -1,4 +1,6 @@
 ---
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync } from 'node:fs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 interface Faq { q: string; a: string; }
@@ -41,6 +43,14 @@ const {
   includedLede = 'No corners cut beneath the surface. Every project is built on the same foundation, written into your estimate up front.',
   introFacts,
 } = Astro.props as Props;
+
+// Lighter WebP copies from tools/hero_variants.py, matched to the source bytes;
+// without both copies the page keeps the original image only.
+const heroFile = `public${heroImg}`;
+const heroHash = existsSync(heroFile) ? createHash('sha256').update(readFileSync(heroFile)).digest('hex').slice(0, 12) : '';
+const heroSrcset = heroHash && [720, 1200].every((w) => existsSync(`public/images/_hero/${heroHash}-${w}.webp`))
+  ? `/images/_hero/${heroHash}-720.webp 720w, /images/_hero/${heroHash}-1200.webp 1200w`
+  : '';
 const hasRelated = relatedProjects.length > 0 || relatedReading.length > 0;
 
 interface MatInfo {
@@ -207,7 +217,14 @@ const jsonLd = [
       </div>
     </div>
     <div class="hero-img">
-      <div class="ph" data-label={heroLabel}><img src={heroImg} alt={heroAlt} width="1200" height="900" fetchpriority="high" /></div>
+      <div class="ph" data-label={heroLabel}>{heroSrcset ? (
+        <picture>
+          <source type="image/webp" srcset={heroSrcset} sizes="(max-width: 1024px) calc(100vw - 40px), 560px" />
+          <img src={heroImg} alt={heroAlt} width="1200" height="900" fetchpriority="high" />
+        </picture>
+      ) : (
+        <img src={heroImg} alt={heroAlt} width="1200" height="900" fetchpriority="high" />
+      )}</div>
     </div>
   </section>
 
