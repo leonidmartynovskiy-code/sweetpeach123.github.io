@@ -1,16 +1,19 @@
 ---
 title: "Pavers in South Florida: The Complete Homeowner's Guide"
-seoTitle: "Pavers in South Florida · Complete Guide"
-description: "A homeowner's guide to paver driveways, patios, and pool decks in South Florida: choosing materials, colors, and patterns, what makes an installation last, and how to care for it."
+seoTitle: "Pavers in South Florida: Driveways, Patios, Pool Decks"
+description: "Plan pavers in Palm Beach County: materials, driveway removal and base preparation, borders, joint filling and care, with examples from our installations."
 slug: "pavers-south-florida-complete-guide"
 pubDate: 2026-07-28
+updatedDate: 2026-12-27
 heroImage: "/images/pavers-south-florida-complete-guide.jpg"
 draft: false
 ---
 
 *Hero image: AI-generated illustration, not a photograph of a completed project.*
 
-A well-built paver surface is one of the few home improvements that looks better in person than it does on paper, and one of the fewer still that keeps performing for decades in a climate as demanding as ours. If you are considering pavers for a driveway, a patio, or the deck around your pool, this guide is the place to start. It gathers everything a South Florida homeowner should understand before beginning, from choosing a material to caring for the finished surface, and points you toward deeper reading on each topic along the way.
+Choosing pavers starts with how you will use the space and what is already there. A driveway replacement needs a different construction scope from a new pedestrian patio, even when the finished surfaces use the same material.
+
+For South Florida homes, the material choices include concrete, natural stone, porcelain and clay brick; lasting performance depends on the base, secured edges and drainage as well as the selected pavers. We install across Palm Beach County, and our [paver driveway installation service](/services/driveways/) covers projects involving removal of old surfaces, base preparation and the details at the driveway edge.
 
 ## Why pavers make sense in South Florida
 
@@ -28,13 +31,13 @@ A [paver driveway](/services/driveways/) is the first thing you and your guests 
 
 The word paver covers several very different materials, and the right one depends on the look you want and where it is going.
 
-**Concrete pavers** are the versatile, cost-effective workhorse, available in a huge range of colors, shapes, and finishes, and strong enough for any application including driveways.
+**Concrete pavers** are the versatile, cost-effective workhorse, available in a huge range of colors, shapes, and finishes, and strong enough for any application including driveways. On one of our Royal Palm Beach jobs, we used standard-shape colored concrete pavers in an interlocking pattern.
 
 **Natural stone** brings a character that manufactured products cannot copy. Travertine and shell stone are especially at home here, staying cooler in the sun and carrying a texture that suits waterfront and resort-style homes. Our piece on [shell stone pavers](/blog/shellstone-pavers-south-florida/) explains why the material has become a South Florida favorite, and our [natural stone service](/services/natural-stone/) covers installation.
 
-**Porcelain pavers** are the newest option and the most technically impressive: dense, fade-proof, and remarkably low-maintenance, with large-format sizes that give a clean, contemporary look. If that direction appeals to you, see our guide to [large-format porcelain pavers](/blog/large-format-porcelain-pavers-south-florida/).
+**Porcelain pavers** are the newest option and the most technically impressive: dense and low-maintenance, with large-format sizes that give a clean, contemporary look. If that direction appeals to you, see our guide to [large-format porcelain pavers](/blog/large-format-porcelain-pavers-south-florida/). Our Boynton Beach driveway remodel used 16-by-32-inch porcelain pavers with spacers.
 
-**Brick** remains a timeless choice for homeowners drawn to traditional architecture.
+**Brick** remains a timeless choice for homeowners drawn to traditional architecture. On our Palm Beach driveway project, we laid 4-by-8-inch clay brick pavers in a 45-degree herringbone pattern.
 
 ## Color and pattern: where design happens
 
@@ -44,21 +47,43 @@ Pattern is the other half of the equation. The way units are laid, whether a cla
 
 ## What makes an installation last
 
-This is the part homeowners see least and should understand most, because it is where good and poor installations truly diverge. A paver surface is only as good as what lies beneath it.
+CMHA's [Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/) recommends a minimum 4-inch base after compaction for patios, sidewalks and pedestrian areas over well-drained soils. For residential driveways on well-drained soils, the recommended base is at least 6 inches thick. These are base measurements for interlocking concrete construction, separate from the thickness of the surface pavers.
 
-A lasting installation starts with proper excavation and a compacted base of crushed stone, four to six inches deep for patios and walkways and considerably deeper for driveways. On top of that base sits a thin leveling layer of sand, then the pavers themselves. The perimeter is locked in place with edge restraints so the whole field cannot creep outward over time, and the entire surface is pitched to drain water away from the house, which is essential given our heavy rain and sandy soil. Skip any of these steps and even premium pavers will settle, shift, and separate. A transparent estimate should spell out the base, the drainage, and the edge restraints, with no vague language and no surprise change orders later.
+For vehicular areas, CMHA calls for at least 98% of modified Proctor density, determined by ASTM D1557 or AASHTO T180. Our Royal Palm Beach and Palm Beach driveway scopes specified a 6-inch rock base in the driveway and swale areas, with a minimum 98% compaction requirement under AASHTO T 180.
+
+The base must also be graded correctly before the bedding sand is placed. CMHA says bedding sand should not compensate for an uneven base caused by inconsistent compaction or improper grading. If the base is uneven, address that condition in the base work before proceeding with the sand layer.
+
+On top of the compacted rock base sits a thin bedding layer of sand, followed by the pavers. The perimeter is held by edge restraints so the field cannot creep outward. The finished surface is pitched to drain water away from the house.
+
+CMHA identifies edge restraints as a key part of the interlocking concrete system. The border's layout and its support are separate details. On our Delray Beach job, a single soldier course border sat on a hidden concrete footer. On the Boynton Beach porcelain remodel, the open edge borders were mortar-set to the rock bed.
+
+The joint material also changes with the installation. We used a mason sand and portland cement grout on the Palm Beach clay brick driveway and polymeric sand on the Boynton Beach porcelain remodel.
+
+A written estimate should explain the base preparation and drainage, identify any base being retained, and name the edge restraint and joint fill.
+
+## What a paver driveway installation involves in Palm Beach County
+
+On one of our jobs completed in Royal Palm Beach in October 2026, we removed existing concrete, dirt and sod from the driveway and extension areas, then graded and compacted. We installed a 6-inch rock base for the front driveway and swale areas, compacted to a minimum 98% of maximum density under AASHTO T 180. Standard-shape colored concrete pavers were sand-set in an interlocking pattern across the driveway, walkway, extension and entry, with a single soldier course border. A permit runner handled the permit applications.
+
+Our Palm Beach driveway project, completed in December 2026, began with removal of the existing pavers, followed by grading and compaction. Its 6-inch rock base also covered the driveway and swale areas, with a minimum 98% compaction requirement under AASHTO T 180. We sand-set 4-by-8-inch clay brick pavers in a 45-degree herringbone pattern. The joints were filled with a grout mixture of mason sand and portland cement.
+
+For a Boynton Beach remodel completed in June 2026, we removed existing concrete pavers down to the rock bed. We widened the driveway from 10 feet to 12 feet and the walkway from about 2.5 feet to 4 feet. The new 16-by-32-inch porcelain pavers were set with 1/8-inch spacers for consistent joints and to prevent edge chipping. Open edge borders were mortar-set directly to the rock bed, and the joints received polymeric sand. A permit runner handled the permit.
+
+An existing compacted base can also form part of a replacement scope. On our Delray Beach job completed in February 2026, we removed the asphalt swale and old pavers at the front driveway. We sand-set standard-shape colored concrete pavers over the existing compacted base in an interlocking pattern with a single soldier course border. The border was secured on a shovel-dug 8-by-8-inch concrete footer, with the pavers thin-set to it so the footer remained hidden. This was the specified alternative to a hand-troweled concrete edge restraint. A permit runner handled the permit for that job as well.
+
+On a North Palm Beach project completed in February 2026, the removal scope included an existing concrete slab, soil, sod and pavers, all excavated and hauled off. Limestone road base rock and bedding sand arrived in stages. We installed about 14 pallets of 8-by-12-inch concrete pavers in a breaking line pattern. For a driveway replacement, request an estimate covering removal and any widening, with the base areas to be rebuilt or retained identified.
 
 ## Living with pavers: care and maintenance
 
-Pavers are low-maintenance, not no-maintenance, and understanding a few things up front saves worry down the road.
+Pavers need some maintenance, and knowing a few things up front saves worry later.
 
 New pavers sometimes develop a temporary white haze called efflorescence, which looks alarming but is a normal, harmless part of concrete curing and fades on its own. Our article on [efflorescence on pavers](/blog/efflorescence-on-pavers-south-florida/) explains what it is and, just as important, what not to do about it.
 
-Over the longer term, the single best thing you can do for a paver surface is to have it professionally cleaned and sealed every twelve to eighteen months. Sealing revives faded color, locks joint sand in place so weeds and ants cannot take hold, and protects against stains. Our [clean and seal service](/services/clean-seal/) is built around that maintenance cycle. Beyond that, an occasional rinse and prompt attention to any settled paver is really all a good installation asks of you.
+Over the longer term, the single best thing you can do for a paver surface is to have it professionally cleaned and sealed. The timing depends on the surface and its condition. Sealing revives faded color, helps hold joint sand in place, which makes it harder for weeds and ants to settle in the joints, and adds protection against stains. Our [clean and seal service](/services/clean-seal/) covers that maintenance work. Beyond that, an occasional rinse and prompt attention to any settled paver is really all a good installation asks of you.
 
 ## Staying current: where paver design is heading
 
-Materials and styles do move, even in a category as classic as hardscape. Larger formats, cooler and more natural color palettes, and seamless indoor-to-outdoor transitions are all shaping recent projects. If you want your surface to feel current for years rather than dated in two, our overview of [hardscape trends for 2026](/blog/hardscape-trends-2026-south-florida/) is worth a read before you finalize your choices.
+Materials and styles do move, even in a category as classic as hardscape. Larger formats, cooler and more natural color palettes, and smooth indoor-to-outdoor transitions are all shaping recent projects. If you want your surface to feel current for years rather than dated in two, our overview of [hardscape trends for 2026](/blog/hardscape-trends-2026-south-florida/) is worth a read before you finalize your choices.
 
 ## Choosing the right team
 
@@ -66,4 +91,4 @@ The best material and design in the world cannot survive a careless installation
 
 We serve Palm Beach County exclusively, which lets us give every project our full attention and stay close to local codes and conditions. If a new driveway, patio, or pool deck is on your mind, the simplest next step is to [request a free on-site visit](/contact/), where we will measure the space and walk through the details to build the cleanest estimate possible. For larger projects, [financing options](/financing/) are available as well.
 
-Pavers are a long-term investment in how your home looks, functions, and feels every day you come home to it. Understanding the material, the design choices, and above all what makes an installation last is how you make that investment a good one. Use the guides linked throughout this page to go deeper on any piece, and reach out whenever you are ready to talk through your own project.
+Pavers are a long-term investment, and the base under them decides how well it pays off. Use the guides linked throughout this page to go deeper on any piece, and reach out whenever you are ready to talk through your own project.
