@@ -1,3 +1,8 @@
+/* Metric-matched local fallbacks: keep text the same size while Google Fonts load (CLS). Values from fontTools, 2026-12-24. */
+@font-face{font-family:'Cormorant Fallback';src:local('Georgia');font-weight:100 500;size-adjust:88.88%;ascent-override:103.96%;descent-override:32.29%;line-gap-override:0%}
+@font-face{font-family:'Cormorant Fallback';src:local('Georgia Bold'),local('Georgia-Bold');font-weight:600 900;size-adjust:88.88%;ascent-override:103.96%;descent-override:32.29%;line-gap-override:0%}
+@font-face{font-family:'Cormorant Fallback';src:local('Georgia Italic'),local('Georgia-Italic');font-style:italic;size-adjust:88.88%;ascent-override:103.96%;descent-override:32.29%;line-gap-override:0%}
+@font-face{font-family:'Jost Fallback';src:local('Arial'),local('ArialMT');size-adjust:93.54%;ascent-override:114.39%;descent-override:40.09%;line-gap-override:0%}
 :root{
   --ivory:#F6F1E7;
   --ivory-2:#EFE8D9;
@@ -9,8 +14,8 @@
   --muted:#5A594F;
   --line:rgba(35,35,31,.14);
   --line-light:rgba(246,241,231,.22);
-  --serif:'Cormorant Garamond',Georgia,serif;
-  --sans:'Jost',system-ui,sans-serif;
+  --serif:'Cormorant Garamond','Cormorant Fallback',Georgia,serif;
+  --sans:'Jost','Jost Fallback',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
