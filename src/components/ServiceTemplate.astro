@@ -14,6 +14,7 @@ interface Props {
   eyebrow: string;
   h1: string;
   h1em?: string;           // optional italic/brass tail of the headline
+  h1Break?: boolean;       // put the italic tail on its own line on phones (headline on the line-break edge)
   lede: string;
   heroImg: string;
   heroAlt: string;
@@ -35,7 +36,7 @@ interface Props {
   materialsHeading?: string; // section h2, default "Choose your finish."
 }
 const {
-  seoTitle, seoDescription, name, crumb, eyebrow, h1, h1em, lede,
+  seoTitle, seoDescription, name, crumb, eyebrow, h1, h1em, h1Break, lede,
   heroImg, heroAlt, heroLabel, intro, benefits, included, includedNote, materials, serviceLevels = [], faqs,
   relatedProjects = [], relatedReading = [], materialImages = {},
   materialsLabel = 'Materials', materialsHeading = 'Choose your finish.',
@@ -209,7 +210,7 @@ const jsonLd = [
   <section class="wrap hero">
     <div class="hero-text">
       <div class="eyebrow" set:html={eyebrow.replace(' · Palm Beach County', '<span class="eb-sep"> · </span><span class="nb">Palm Beach County</span>')}></div>
-      <h1>{h1} {h1em && <em>{h1em}</em>}</h1>
+      <h1 class:list={[{ 'h1-break': h1Break }]}>{h1} {h1em && <em>{h1em}</em>}</h1>
       <p class="lede">{lede}</p>
       <div class="hero-cta">
         <a href="/contact/" class="btn btn-brass">Request your on-site visit</a>

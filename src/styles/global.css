@@ -1,7 +1,7 @@
-/* Metric-matched local fallbacks: keep text the same size while Google Fonts load (CLS). Values from fontTools, 2026-12-24. */
+/* Metric-matched local fallbacks: keep text the same size while Google Fonts load (CLS). Values from fontTools, 2026-12-24; italic measured against Cormorant italic 2026-12-28. */
 @font-face{font-family:'Cormorant Fallback';src:local('Georgia');font-weight:100 500;size-adjust:88.88%;ascent-override:103.96%;descent-override:32.29%;line-gap-override:0%}
 @font-face{font-family:'Cormorant Fallback';src:local('Georgia Bold'),local('Georgia-Bold');font-weight:600 900;size-adjust:88.88%;ascent-override:103.96%;descent-override:32.29%;line-gap-override:0%}
-@font-face{font-family:'Cormorant Fallback';src:local('Georgia Italic'),local('Georgia-Italic');font-style:italic;size-adjust:88.88%;ascent-override:103.96%;descent-override:32.29%;line-gap-override:0%}
+@font-face{font-family:'Cormorant Fallback';src:local('Georgia Italic'),local('Georgia-Italic');font-style:italic;size-adjust:78.62%;ascent-override:117.53%;descent-override:36.51%;line-gap-override:0%}
 @font-face{font-family:'Jost Fallback';src:local('Arial'),local('ArialMT');size-adjust:93.54%;ascent-override:114.39%;descent-override:40.09%;line-gap-override:0%}
 :root{
   --ivory:#F6F1E7;
@@ -86,6 +86,8 @@ nav.menu .drop a:hover{background:var(--ivory-2);color:var(--brass-dark)}
 .hero-text{padding:84px 56px 84px 0}
 .hero h1{font-size:clamp(38px,5.4vw,74px);letter-spacing:-.01em}
 .hero h1 em{font-style:italic;color:var(--brass-dark)}
+/* Headlines that sit on the one-/two-line edge at phone widths: fix the break so it does not jump while fonts load (CLS). */
+@media (max-width:400px){.hero h1.h1-break em{display:block}}
 .hero p.lede{font-size:18px;font-weight:300;color:var(--muted);max-width:30em;margin:26px 0 36px}
 .hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .hero-img{position:relative;min-height:560px}
