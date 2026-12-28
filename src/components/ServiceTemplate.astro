@@ -34,6 +34,7 @@ interface Props {
   materialImages?: Record<string, string>;  // per-page override of the shared finish photos
   materialsLabel?: string;   // section eyebrow, default "Materials"
   materialsHeading?: string; // section h2, default "Choose your finish."
+  jobsSummary?: { label: string; heading: string; paras: string[] };  // what past local jobs involved (shown below the checklist)
 }
 const {
   seoTitle, seoDescription, name, crumb, eyebrow, h1, h1em, h1Break, lede,
@@ -42,7 +43,7 @@ const {
   materialsLabel = 'Materials', materialsHeading = 'Choose your finish.',
   includedHeading = 'What every install includes.',
   includedLede = 'No corners cut beneath the surface. Every project is built on the same foundation, written into your estimate up front.',
-  introFacts,
+  introFacts, jobsSummary,
 } = Astro.props as Props;
 
 // Lighter WebP copies from tools/hero_variants.py, matched to the source bytes;
@@ -278,6 +279,18 @@ const jsonLd = [
       </ul>
     </div>
   </section>
+
+  {jobsSummary && (
+  <section class="block wrap" style="padding-bottom:44px">
+    <div class="sec-head">
+      <span class="sec-num">{jobsSummary.label}</span>
+      <h2>{jobsSummary.heading}</h2>
+    </div>
+    <div class="intro-copy" style="max-width:68ch">
+      {jobsSummary.paras.map((t) => <p>{t}</p>)}
+    </div>
+  </section>
+  )}
 
   {materials.length > 0 && (
   <section class="block wrap" style="padding-bottom:44px">
