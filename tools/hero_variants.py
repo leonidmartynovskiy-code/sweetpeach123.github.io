@@ -1,4 +1,4 @@
-"""Create WebP copies of blog and service-page hero images for mobile and desktop delivery.
+"""Create WebP copies of blog, service-page and city-page hero images for mobile and desktop delivery.
 
 Names carry the SHA-256 prefix of the source file, so a replaced source image
 never reuses an old copy: the template only finds copies that match the bytes.
@@ -12,6 +12,9 @@ import subprocess
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / 'public/images/_hero'
 WIDTHS = (720, 1200)
+# City pages (LocalServiceTemplate) use the photo as a full-bleed CSS background under a dark film:
+# a phone copy and a desktop copy at the source width.
+CITY_WIDTHS = (720, 1600)
 
 OUT.mkdir(parents=True, exist_ok=True)
 wanted = set()
@@ -25,10 +28,17 @@ for page in sorted((ROOT / 'src/pages/services').glob('*.astro')):
     m = re.search(r"^\s*heroImg:\s*'([^']+)'", page.read_text(), re.M)
     if m:
         sources.append(m.group(1))
-for rel in dict.fromkeys(sources):
+city_sources = []
+for page in sorted((ROOT / 'src/pages/services').glob('*/[[]city[]].astro')):
+    m = re.search(r"^\s*heroBg:\s*'([^']+)'", page.read_text(), re.M)
+    if m:
+        city_sources.append(m.group(1))
+jobs = [(rel, WIDTHS) for rel in dict.fromkeys(sources)]
+jobs += [(rel, CITY_WIDTHS) for rel in dict.fromkeys(city_sources)]
+for rel, widths in jobs:
     src = ROOT / 'public' / rel.lstrip('/')
     digest = hashlib.sha256(src.read_bytes()).hexdigest()[:12]
-    for w in WIDTHS:
+    for w in widths:
         dst = OUT / f'{digest}-{w}.webp'
         wanted.add(dst.name)
         if not dst.exists():

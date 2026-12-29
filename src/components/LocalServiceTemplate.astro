@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import type { City } from '../data/cities';
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync } from 'node:fs';
 
 interface Chip { label: string; slug: string; }
 interface Faq { q: string; a: string; }
@@ -25,6 +27,19 @@ const {
   seoTitle, seoDescription, service, city, lede, intro, localNote, handles, faqs,
   heroImg, heroAlt, heroBg, services, cities, approvalsLabel,
 } = Astro.props as Props;
+
+// Lighter WebP copies of the hero backdrop from tools/hero_variants.py, matched to the source bytes;
+// without both copies (or without image-set type() support) the original JPG stays.
+const bgFile = heroBg ? `public${heroBg}` : '';
+const bgHash = bgFile && existsSync(bgFile) ? createHash('sha256').update(readFileSync(bgFile)).digest('hex').slice(0, 12) : '';
+const bgHasWebp = bgHash && [720, 1600].every((w) => existsSync(`public/images/_hero/${bgHash}-${w}.webp`));
+const heroStyle = !heroBg ? undefined : [
+  `--lg-hero-bg:url('${heroBg}')`,
+  ...(bgHasWebp ? [
+    `--lg-hero-bg-lg:image-set(url('/images/_hero/${bgHash}-1600.webp') type('image/webp'), url('${heroBg}') type('image/jpeg'))`,
+    `--lg-hero-bg-sm:image-set(url('/images/_hero/${bgHash}-720.webp') type('image/webp'), url('${heroBg}') type('image/jpeg'))`,
+  ] : []),
+].join(';');
 
 const hoaLabel = approvalsLabel ?? (
   city.hoa === 'property-specific' ? 'Confirm city / association requirements' :
@@ -58,7 +73,7 @@ const faqLd = {
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
 
   <!-- ===== HERO: dark, centered — deliberately unlike the split service hero ===== -->
-  <section class:list={['lg-hero', { 'lg-hero-photo': heroBg }]} style={heroBg ? `--lg-hero-bg:url('${heroBg}')` : undefined}>
+  <section class:list={['lg-hero', { 'lg-hero-photo': heroBg }]} style={heroStyle}>
     <div class="wrap">
       <nav class="lg-crumbs" aria-label="Breadcrumb">
         <a href="/">Home</a><span>/</span>
@@ -187,6 +202,13 @@ const faqLd = {
   .lg-hero { background: var(--green-deep); color: var(--ivory); padding: clamp(46px, 8vw, 92px) 0 clamp(90px, 12vw, 150px); text-align: center; }
   /* Optional photo backdrop with a dark film so the text stays readable */
   .lg-hero-photo { background-image: linear-gradient(rgba(16,44,36,.72), rgba(13,34,28,.86)), var(--lg-hero-bg); background-size: cover; background-position: center; }
+  /* WebP backdrop where image-set() with type() works: phone copy up to 760px, desktop copy above */
+  @supports (background-image: image-set(url('x.webp') type('image/webp'))) {
+    .lg-hero-photo { background-image: linear-gradient(rgba(16,44,36,.72), rgba(13,34,28,.86)), var(--lg-hero-bg-lg, var(--lg-hero-bg)); }
+    @media (max-width: 760px) {
+      .lg-hero-photo { background-image: linear-gradient(rgba(16,44,36,.72), rgba(13,34,28,.86)), var(--lg-hero-bg-sm, var(--lg-hero-bg)); }
+    }
+  }
   .lg-crumbs { font-family: var(--sans); font-size: 12px; letter-spacing: .04em; color: rgba(246,241,231,.6); margin-bottom: 26px; }
   .lg-crumbs a { color: rgba(246,241,231,.8); }
   .lg-crumbs a:hover { color: var(--ivory); }
