@@ -41,6 +41,15 @@ const heroStyle = !heroBg ? undefined : [
   ] : []),
 ].join(';');
 
+// The smaller in-page photo (168px card) reuses the phone WebP copy of its own source when one exists.
+const imgFile = `public${heroImg}`;
+const imgHash = existsSync(imgFile) ? createHash('sha256').update(readFileSync(imgFile)).digest('hex').slice(0, 12) : '';
+const imgWebp = imgHash && existsSync(`public/images/_hero/${imgHash}-720.webp`) ? `/images/_hero/${imgHash}-720.webp` : '';
+const imgStyle = [
+  `--lg-img:url('${heroImg}')`,
+  ...(imgWebp ? [`--lg-img-webp:image-set(url('${imgWebp}') type('image/webp'), url('${heroImg}') type('image/jpeg'))`] : []),
+].join(';');
+
 const hoaLabel = approvalsLabel ?? (
   city.hoa === 'property-specific' ? 'Confirm city / association requirements' :
   city.hoa === 'none' ? 'No HOA · city / district review' :
@@ -132,7 +141,7 @@ const faqLd = {
       <div class="lg-side-card">
         <span class="lg-eyebrow">Why {city.name}</span>
         <p class="lg-why">{city.blurb}</p>
-        <div class="lg-hero-img" style={`background-image:url('${heroImg}')`} role="img" aria-label={heroAlt}></div>
+        <div class="lg-hero-img" style={imgStyle} role="img" aria-label={heroAlt}></div>
         <a href="/contact/" class="btn btn-brass lg-side-btn">Book your on-site visit</a>
         <a href="tel:+15618348880" class="lg-side-call">or call (561) 834-8880</a>
       </div>
@@ -247,7 +256,10 @@ const faqLd = {
   .lg-side-card { background: var(--green); color: var(--ivory); border-radius: 6px; padding: 26px; }
   .lg-side-card .lg-eyebrow { color: var(--brass); }
   .lg-why { font-family: var(--serif); font-size: 20px; line-height: 1.42; margin: 12px 0 20px; color: var(--ivory); }
-  .lg-hero-img { height: 168px; border-radius: 4px; background-size: cover; background-position: center; margin-bottom: 22px; }
+  .lg-hero-img { height: 168px; border-radius: 4px; background-image: var(--lg-img); background-size: cover; background-position: center; margin-bottom: 22px; }
+  @supports (background-image: image-set(url('x.webp') type('image/webp'))) {
+    .lg-hero-img { background-image: var(--lg-img-webp, var(--lg-img)); }
+  }
   .lg-side-btn { width: 100%; justify-content: center; }
   .lg-side-call { display: block; text-align: center; margin-top: 14px; font-size: 13px; letter-spacing: .06em; color: rgba(246,241,231,.75); }
 
