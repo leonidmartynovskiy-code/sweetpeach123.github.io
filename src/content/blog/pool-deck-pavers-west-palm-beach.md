@@ -4,7 +4,7 @@ seoTitle: "Pool Deck Pavers West Palm Beach | Pavers of Palm Beach"
 description: "Pool deck pavers need a compacted base, sand bed, edge support and drainage plan. Historic West Palm Beach addresses need historic approval before permits."
 slug: "pool-deck-pavers-west-palm-beach"
 pubDate: 2026-09-19
-updatedDate: 2026-12-07
+updatedDate: 2026-12-30
 heroImage: "/images/pool-deck-pavers-west-palm-beach.jpg"
 draft: false
 ---
@@ -37,13 +37,31 @@ For a stone deck, discuss the field pavers together with any coping or step work
 
 Our September limestone deck used hidden edge restraint. The October porcelain deck in Boynton Beach used hidden concrete edge restraint, which our proposal described as intended to give the deck a finished look. These details belong at the outer limits of the deck, alongside the separate coping detail at the pool.
 
-On the Wellington marble remodel, the coping had an approximate 1.5-inch overhang. A new 1.7-inch-thick Frontier drain replaced the existing drainage line. The pool was drained by a pool plastering subcontractor so a precision saw could separate the old coping from the waterline tile. For a replacement involving coping, include that removal work in the discussion before selecting only the deck pavers.
+On the Wellington marble remodel, a new 1.7-inch-thick Frontier drain replaced the existing drainage line. For a replacement involving coping, include the removal work in the discussion before selecting only the deck pavers.
 
 The Boynton Beach porcelain job included installation of an owner-supplied deco drain at the pool area. For your deck, mark the current drain on a photo or plan and identify the proposed work at that location. If the drain will be replaced, show the replacement line on the same plan as the new deck.
 
 Open edges also need attention during repairs. In an April 2026 Palm Beach County natural stone repair project, our proposal included new border material along open edges where lifting occurred. If part of your deck stays, show the limits of the repair and how those edges will be closed.
 
 Request a scope discussion through our [pool deck installation service](/services/pool-decks/) with photos of the coping and existing drain. Use that discussion to identify which components remain and which need to be included with the new pavers.
+
+## Natural stone pool coping and other coping options
+
+Natural stone pool coping can be marble, travertine or limestone, used at the pool edge as well as in the deck field. Porcelain and concrete bullnose coping are other options. For a West Palm Beach remodel, choose the material together with the edge profile: a bullnose, beveled edge or overhang.
+
+On a remodel we completed in Wellington in July 2026, we used marble, with about 1.5 inches of coping overhang. The pool was drained to reach the underside of the existing coping. A pool plastering subcontractor used a precision saw to separate the coping from the waterline tile.
+
+For one of our Boynton Beach jobs, completed in August 2025, we installed about 97 linear feet of porcelain coping along the pool's infinity edge. The porcelain pieces were shaped and smoothed on site, with beveled edges on both top and bottom.
+
+On another Boynton Beach project, completed in January 2026, we removed the existing concrete coping by hand and prepared the pool beam surface. We built up the beam so the new pavers would sit at the same level as the existing deck, then installed porcelain pavers as the coping. Include that support and elevation work when comparing a coping replacement with a change to the deck field.
+
+### Repair or replace loose coping
+
+Loose coping can be lifted and reset using the original pieces. Our repairs have included removing old setting material and resetting adjacent deck pavers where elevations needed correction. Replacement means new coping, and the beam is prepared first.
+
+On one of our Delray Beach jobs, completed in June 2026, we lifted loose pieces on one side of the pool and ground down the old thin-set. We re-secured 23 feet of existing concrete bullnose coping to the beam and grouted it with standard colored grout. The proposal stated that the new grout would not match the existing grout.
+
+In Wellington, a repair we completed in February 2026 involved removing about 34 loose coping pieces and mortar-setting them back into place to remove trip hazards. We also lifted and reset some deck pavers around the coping to correct elevations. On another Wellington repair, completed in May 2025, we removed existing coping on both sides of the pool, prepared the beam, and reinstalled and regrouted the original pieces.
 
 ## Working around a screen enclosure
 
@@ -78,6 +96,6 @@ To prepare a West Palm Beach pool deck consultation, send:
 - The property address and any existing survey or historic review correspondence.
 - An overall deck photo, plus views of the coping and drain.
 - Photos of the screen enclosure base, if present, and any areas needing repair.
-- The material you are considering and a description of what you want to retain.
+- The deck material you are considering, the coping material and edge profile you want, and a description of what you want to retain.
 
 [Request a pool deck pavers consultation in West Palm Beach](/services/pool-decks/west-palm-beach/) to discuss the existing deck and the proposed installation. The scope discussion should cover preparation and the pool-edge work, with any screen enclosure coordination and historic review identified before the work is scheduled.
