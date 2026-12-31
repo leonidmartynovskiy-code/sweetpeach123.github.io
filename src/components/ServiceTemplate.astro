@@ -19,6 +19,8 @@ interface Props {
   heroImg: string;
   heroAlt: string;
   heroLabel: string;
+  /** Phones (up to 760px) get the 720 copy only: for heavy hero photos where the 1200 copy is the LCP bottleneck on 3x screens. */
+  heroPhoneCopy?: boolean;
   intro: string[];         // paragraphs
   benefits: Benefit[];
   included: string[];      // "our standard" checklist
@@ -38,7 +40,7 @@ interface Props {
 }
 const {
   seoTitle, seoDescription, name, crumb, eyebrow, h1, h1em, h1Break, lede,
-  heroImg, heroAlt, heroLabel, intro, benefits, included, includedNote, materials, serviceLevels = [], faqs,
+  heroImg, heroAlt, heroLabel, heroPhoneCopy = false, intro, benefits, included, includedNote, materials, serviceLevels = [], faqs,
   relatedProjects = [], relatedReading = [], materialImages = {},
   materialsLabel = 'Materials', materialsHeading = 'Choose your finish.',
   includedHeading = 'What every install includes.',
@@ -221,6 +223,7 @@ const jsonLd = [
     <div class="hero-img">
       <div class="ph" data-label={heroLabel}>{heroSrcset ? (
         <picture>
+          {heroPhoneCopy && <source type="image/webp" media="(max-width: 760px)" srcset={`/images/_hero/${heroHash}-720.webp`} />}
           <source type="image/webp" srcset={heroSrcset} sizes="(max-width: 1024px) calc(100vw - 40px), 560px" />
           <img src={heroImg} alt={heroAlt} width="1200" height="900" fetchpriority="high" />
         </picture>
