@@ -1,14 +1,15 @@
 ---
 title: "Polymeric Sand in Delray Beach: How Long to Stay Off Pavers?"
-seoTitle: "Delray Beach Polymeric Sand: When Can You Use Pavers?"
-description: "Plan about a day before walking and longer for cars: product sheets give 24-48 or at least 72 hours. Follow the installed sand's label and rain limits."
+seoTitle: "Delray Beach Polymeric Sand: Walking, Driving and Sealing"
+description: "Walking and driving waits in hours, plus how long to wait before sealing pavers after polymeric sand and the extra rule for new concrete pavers."
 slug: stay-off-pavers-after-polymeric-sand-delray-beach
 pubDate: "2026-12-09T08:30:00-05:00"
+updatedDate: 2027-01-01
 heroImage: "/images/stay-off-pavers-after-polymeric-sand-delray-beach.jpg"
 draft: false
 ---
 
-After polymeric sand work in Delray Beach, plan on about a day before walking on the pavers and longer before driving on them. Sika Evolution specifies at least 24 hours for feet and 72 hours for cars; Techniseal RG+ gives 24-48 hours for cars. Follow the product actually installed. Plan at least 24 rain-free hours, with Sika requiring 48 when joints exceed 1/2 inch, and keep nearby sprinklers off for its stated 72 hours. Damp conditions extend drying, so the label and site conditions govern reopening.
+After polymeric sand work in Delray Beach, plan about a day before walking: Sika Evolution specifies at least 24 hours for feet and 72 hours for cars, while Techniseal RG+ gives 24-48 hours for cars. Plan in weeks before sealing: Sika requires at least 30 days, and Alliance Gator's FAQ calls for 30 days of fairly dry weather for a mature joint. New concrete pavers add the 60-day wait from installation in Alliance's Natural Look sealer instructions.
 
 *AI illustration of paver joints after re-sanding, not a completed project or proof of results.*
 
@@ -16,18 +17,33 @@ Our [paver cleaning and sealing service in Delray Beach](/services/clean-seal/de
 
 ## How long should you wait for foot and car traffic?
 
-The [Evolution Polymeric Sand product data sheet](https://can.sika.com/dms/getdocument.get/6f564287-169d-443f-b456-857ba98a93a7/evolution-polymericsand.pdf) sets a minimum of 24 hours before foot traffic and at least 72 hours before vehicles. Its curing instructions also say cold or damp conditions make the wait longer.
+The [Evolution Polymeric Sand product data sheet](https://can.sika.com/dms/getdocument.get/6f564287-169d-443f-b456-857ba98a93a7/evolution-polymericsand.pdf) sets a minimum of 24 hours before foot traffic and at least 72 hours before vehicles. Cold or damp conditions make the wait longer.
 
 The [RG+ Polymeric Sand technical data sheet](https://res.cloudinary.com/canac-prod/image/upload/FT_groupe_rg_polysand_EN) gives 24 to 48 hours for motor vehicles. Its pedestrian entry says "no specific considerations." It also requires complete drying after initial wetting and explains that cool, damp conditions slow drying.
 
-| Product | Before cars |
-| --- | --- |
-| Evolution | At least 72 hours |
-| RG+ | 24-48 hours |
+For planning, leave about a day for pedestrian access and more time for vehicles, then follow the installed product's directions. RG+ directs all joint replacement projects to HP2 Polymeric Sand, so its traffic figures are a comparison between instructions; replacement work needs a product suited to that use.
 
-The walking instructions remain different: Evolution has a stated 24-hour minimum, while RG+ has the pedestrian wording above. For planning an upcoming job, leave about a day for pedestrian access and reserve more time for vehicles, then set the actual reopening instructions from the selected product's current label.
+## How long to wait before sealing pavers after polymeric sand
 
-Product selection matters for existing joints. The RG+ sheet directs all joint replacement projects to HP2 Polymeric Sand. Its traffic figures illustrate how instructions differ between products; a re-sanding specification needs a product approved for that use. The brand used on our Delray Beach job below is unrecorded, so use the product name on your own work order or bag to obtain the applicable directions.
+Sika Evolution requires at least 30 days before sealers or cleaners, even after the pavers reopen to traffic. Alliance's [Gator Paver and Stone Sealers FAQ](https://alliancegator.com/faq/gator-paver-and-stone-sealers/) gives both an initial hardening period and a longer wait for a mature joint. Schedule the two separately.
+
+| Source | Minimum before sealer | Applies to |
+| --- | --- | --- |
+| Sika Evolution | 30 days | Sealer or cleaner |
+| Alliance FAQ | 72 hours | Dry, hard sand |
+| Alliance FAQ | 30 days | Mature joint; fairly dry weather |
+| Natural Look TDS | 48 hours; no rain | Sand hardening step |
+| Natural Look TDS | 60 days | New concrete pavers |
+
+The FAQ's 72 hours covers sand drying and hardening. Its separate answer requires 30 days of fairly dry weather for a mature polymeric joint. Treat that longer period as the planning basis when using this FAQ to schedule sealing.
+
+The [Gator Seal Natural Look technical data sheet](https://alliancegator.com/wp-content/uploads/documentation/tds/gator-sealers/alliance-tds-seal-natural-look-july-17-2025.pdf) includes at least 48 hours without rain, at a minimum of 32°F (0°C), for Gator Polymeric Sand to harden in its sealing sequence. That is a sand-hardening step before cleaning. The sheet separately requires concrete pavers to wait 60 days from installation before sealing.
+
+The figures differ by product and by stage, so use the longer applicable requirement on the labels of the sand and sealer actually selected. Record the paver installation date separately from the sand installation date: the new-paver wait runs from the former, while the sand wait runs from the latter. Both requirements must be satisfied before coating.
+
+Alliance also directs use of its efflorescence cleaner after its polymeric sand is dry and before sealing. With Evolution, cleaning must respect Sika's 30-day minimum too. Put the cleaning step into the schedule after the applicable sand interval.
+
+In Palm Beach County, rain showers restart a required no-rain drying count. The FAQ's longer period also depends on fairly dry weather; passing calendar days alone cannot confirm that condition. Allow for the drying required by the selected products when setting the sealing visit.
 
 ## What happened on our re-sanding visit
 
@@ -39,40 +55,44 @@ If a visit does include new sealer, its instructions also affect access. Our gui
 
 ## Rain and sprinklers during drying
 
-Sika tells installers to protect Evolution joints from rain for at least 24 hours. For joints wider than 1/2 inch, it requires 48 hours of protection. It also says to postpone installation if rain is expected within the applicable period because heavy rain can wash away or displace the sand.
+Sika requires rain protection for Evolution joints for at least 24 hours, increasing to 48 hours when joints exceed 1/2 inch. Postpone installation if rain is expected within the applicable period: heavy rain can wash away or displace the sand.
 
-Keep nearby sprinkler systems off for at least 72 hours under the Evolution instructions. Check the irrigation schedule before the job so an automatic cycle does not wet the newly filled joints during that period. The same sheet calls for temporary covering if unexpected rain arrives during curing, with the cover removed once the rain stops.
+Keep nearby sprinklers off for at least 72 hours under Evolution's instructions. Check the automatic irrigation schedule before work begins. For unexpected rain during curing, Sika calls for temporary covering, removed once the rain stops.
 
-RG+ can resist an unforeseen rain after 90 minutes, according to its sheet, yet the manufacturer still recommends planning for 24 hours without rain. That early rain resistance has a different purpose from the vehicle waiting period. Use the traffic instructions to decide when the car returns.
+RG+ can resist an unforeseen rain after 90 minutes, yet its sheet recommends planning for 24 hours without rain. Its separate vehicle instructions govern the return of the car. Both sheets describe slower drying in damp conditions.
 
-Both sheets describe slower drying in damp conditions. In our local job's November follow-up, heavy rains preceded sand loss at the tight border joints. That history makes the joint dimensions worth checking alongside the weather window when preparing another re-sanding visit.
+In our Delray Beach job's November follow-up, heavy rains preceded sand loss at the tight border joints. The wider joints held.
 
-For help planning that work, request a [paver cleaning and sealing assessment](/services/clean-seal/) with a close photo of the joints and any known sealer history. We can discuss which areas need attention and whether the proposed visit includes a coating, so the access plan follows the actual work.
+Request a [paver cleaning and sealing assessment](/services/clean-seal/) with a close photo of the joints and any known sealer history. We can discuss the affected areas and whether the planned work includes a coating, so the access plan follows the actual scope.
 
 ## Why the thin border joints lost sand
 
-In November, the homeowner reported sand coming out of very tight joints in the driveway's 4-by-8-inch border after heavy rains. The wider joints held. Our team's assessment on the call was that sand in the tight joints had sat on the beveled edge instead of down inside the joint. That shallow amount was insufficient to hold in place.
+In November, the homeowner reported sand coming out of very tight joints in the driveway's 4-by-8-inch border after heavy rains. Our team's assessment on the call was that sand had sat on the beveled edge instead of down inside the joint. That shallow amount was insufficient to hold in place.
 
-Sika's dimensions help explain the distinction. Evolution requires a minimum joint width of 1/8 inch. The installer fills the joint to its full depth while leaving the top of the sand approximately 1/8 inch below the paver chamfer. The chamfer is the beveled edge. A thin deposit across that bevel does not provide the specified filled joint beneath it.
+Evolution requires a minimum joint width of 1/8 inch. Its instructions call for filling the full joint depth while leaving the sand approximately 1/8 inch below the chamfer, or beveled edge. A thin deposit across the bevel leaves the joint underneath unfilled.
 
 For touch-ups or reinstallation, Sika directs removal of existing sand to full joint depth or at least 1.5 inches before re-sanding. Our [guide to paver joint sand before sealing](/blog/paver-joint-sand-before-sealing/) covers the joint work to discuss before adding a coating.
 
-The RG+ sheet gives its own minimums: a joint width of 1/16 inch and a depth of 1.5 inches. Its instruction to use HP2 for replacement work still applies. A smaller width figure on one sheet should not become permission to spread that product over the top of an existing tight joint.
+RG+ gives a minimum width of 1/16 inch and a depth of 1.5 inches, while directing replacement work to HP2. For joints as tight as those on our job, our team described using standard mason sand. The team explained that sealer helps harden it, while some sand loss can still occur in Florida weather.
 
-For joints as tight as those on this job, our team described using standard mason sand. The team also explained that sealer helps harden it, while some sand loss can still occur in Florida weather. The existing sealer's condition also affected the advice about when to redo that area.
+## When existing sealer changes the schedule
 
-## When new sealer belongs in the schedule
+On our October job, we applied no new sealer over the existing coating. In December, our office advised waiting for that coating to wear before redoing the affected area. The existing sealer's condition affected the proposed return work as well as the joint treatment.
 
-Evolution's sheet requires at least 30 days before applying sealers or cleaners. Its waiting period applies even after the surface has reopened to cars. Carry the sand product's sealer interval into the work schedule if coating is planned for a later visit.
+If your driveway's coating is peeling, our guide to [peeling paver sealer before recoating](/blog/peeling-paver-sealer-before-recoating/) addresses preparation. Include the condition of the existing coating in the scope before choosing a date for new sealer.
 
-On our October job, we applied no new sealer over the existing sealer. In December, our office advised waiting for the existing coating to wear before redoing the affected area.
+### How our proposals handle sand and sealer in one visit
 
-If your driveway's coating is peeling, our guide to [peeling paver sealer before recoating](/blog/peeling-paver-sealer-before-recoating/) addresses that preparation issue. Include the coating's condition in the proposed scope before selecting a date for new sealer.
+Two of our 2026 Palm Beach County cleaning and sealing proposals specify mason sand for concrete pavers. The scope calls for thoroughly cleaning and drying the surfaces, then spreading mason sand into all joints. A joint-stabilizing sealant follows, applied evenly with low-pressure sprayers and back-rolling. Proper curing time comes before a final inspection for consistent sheen.
+
+That concrete-paver sequence uses mason sand stabilized by the sealer, so there is no new polymeric sand requiring its separate waiting period. The drying and curing requirements of the sealer still apply. A proposal covering sand and sealer together should make the type of joint sand clear before the work is scheduled.
+
+For natural stone, those same proposals specify premium polymeric sand in the joints before an impregnating sealer, applied with low-pressure sprayers and microfiber applicators and wiped to a uniform matte finish. Because the proposals leave that interval unstated, have the interval from the selected sand's label written into your own proposal.
 
 ## What to expect from new sand
 
 On this job, the homeowner compared ivory and tan polymeric sand because neither matched the original exactly. Our proposals state that the color of new polymeric sand will not match the existing sand. Choose the replacement color expecting a visible difference from the old joints.
 
-Residue is a separate issue. Sika warns that improper sweeping, compaction or watering can leave white haze on the pavers. Its application instructions call for removing excess sand from the surface before activation. The sheet says haze can dissipate over time, while also requiring at least 30 days before cleaners. Keep any cleanup within the product's instructions.
+Residue is a separate issue. Sika warns that improper sweeping, compaction or watering can leave white haze on pavers. Remove excess sand from the surface before activation. The sheet says haze can dissipate over time and requires at least 30 days before cleaners, so keep cleanup within those instructions.
 
-For your Delray Beach driveway, arrange a discussion through our [local paver cleaning and sealing service](/services/clean-seal/delray-beach/). Share a close view of the border and the wider joints, along with the previous sealer information if available. We can use those details to discuss the joint treatment and an access plan based on the product selected for your work.
+For your Delray Beach driveway, arrange a discussion through our [local paver cleaning and sealing service](/services/clean-seal/delray-beach/). Share close views of the border and wider joints, along with previous sealer information. We can discuss the joint treatment and write the applicable access and sealing intervals into the proposed work.
